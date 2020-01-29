@@ -1,1 +1,2 @@
-Welcome to our miso4208 course wiki!
+Bienvenidos al proyecto miso4208
+
