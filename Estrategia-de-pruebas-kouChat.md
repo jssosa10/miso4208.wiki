@@ -1,0 +1,1 @@
+Descripción app y arquitectura
