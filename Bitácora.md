@@ -1,12 +1,12 @@
 
 ***
-# SPRING 1
+# Spring 1
 
 ***
-## MicroSpring
+## MicroSpring 1
 
 ***
 
-* [[Estrategia de pruebas ghots]]
+* [[Estrategia de pruebas Ghots]]
 * [[Estrategia de pruebas kouChat]]
-* [[Estrategia de pruebas ghots]]
+* [[Estrategia de pruebas Ghots]]
