@@ -1,9 +1,8 @@
 ![](https://raw.github.com/jssosa10/miso4208/master/src/common/images/logo-uniandes.png)
 
-# Spring 1
+## Sprint 1
 
-## MicroSpring 1
-
-* [[Estrategia de pruebas Ghots]]
-* [[Estrategia de pruebas kouChat]]
-* [[Estrategia de pruebas MyExpenses]]
+### MicroSprint 1
+* [Pruebas Exploratorias Ghots](https://github.com/jssosa10/miso4208/wiki/Estrategia-de-pruebas-Ghots)
+* [Pruebas Exploratorias kouChat](https://github.com/jssosa10/miso4208/wiki/Estrategia-de-pruebas-kouChat)
+* [Pruebas Exploratorias MyExpenses](https://github.com/jssosa10/miso4208/wiki/Estrategia-de-pruebas-MyExpenses)
