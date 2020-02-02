@@ -15,8 +15,14 @@ Se instalo ghots localmente en Windows 10 y Linux, para este sistema se tuvo en 
 * se instalo npm para la gestión de packages
 * Se creo un directorio vacío para la instalación de ghost
 
+## Pantallazo de version de Node.js y Npm
+https://github.com/jssosa10/miso4208/blob/master/src/common/setup_app/ghost/nodeynpm.PNG
 
+## Pantallazo de instalacion de ghost
+https://github.com/jssosa10/miso4208/blob/master/src/common/setup_app/ghost/install_ghost.PNG
 
+## Pantallazo de ejecucion de ghost localmente
+https://github.com/jssosa10/miso4208/blob/master/src/common/setup_app/ghost/ghost.PNG
 
 # Pruebas Exploratorias
 
