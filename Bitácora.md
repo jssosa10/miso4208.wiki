@@ -4,4 +4,4 @@
 
 * [[Estrategia de pruebas Ghots]]
 * [[Estrategia de pruebas kouChat]]
-* [[Estrategia de pruebas Ghots]]
+* [[Estrategia de pruebas MyExpenses]]
