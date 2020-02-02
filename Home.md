@@ -19,15 +19,15 @@ Para validar su funcionamiento hemos seleccionados tres proyectos piloto que rep
 | TIPO | NOMBRE| REPOSITORIO |
 | :------------ |:---------------:| -----:|
 | Web | Ghost	| https://github.com/TryGhost/Ghost |
-| Móvil |	MyExpenses |	https://github.com/mtotschnig/MyExpenses |
 | Móvil |	kouchat |	https://github.com/blurpy/kouchat-android |
+| Móvil |	MyExpenses |	https://github.com/mtotschnig/MyExpenses |
 
 El proyecto esta estimado a ejecutarse en 5 Sprints (cada Sprint se conforma de 3 MicroSprint).
 
 ## Sprint 1
 
 ### MicroSprint 1
-* [Pruebas Exploratorias Ghots](https://github.com/jssosa10/miso4208/wiki/Estrategia-de-pruebas-Ghots)
+* [Pruebas Exploratorias Ghost](https://github.com/jssosa10/miso4208/wiki/Estrategia-de-pruebas-Ghost)
 * [Pruebas Exploratorias kouChat](https://github.com/jssosa10/miso4208/wiki/Estrategia-de-pruebas-kouChat)
 * [Pruebas Exploratorias MyExpenses](https://github.com/jssosa10/miso4208/wiki/Estrategia-de-pruebas-MyExpenses)
 
