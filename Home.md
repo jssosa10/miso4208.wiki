@@ -12,15 +12,15 @@ Damos la bienvenida al Wiki  del proyecto grupal para la materia MISO4208 Prueba
 Esta Wiki tiene propósitos académicos.
 
 # Proyecto
-Diseñar una aplicación que permita automatizar procesos de pruebass automáticas tanto a apps *web* como *mobile*
+Diseñar una aplicación que permita automatizar procesos de pruebas automáticas tanto a apps *web* como *mobile*
 
 Para validar su funcionamiento hemos seleccionados tres proyectos que representan una aplicación web y dos móviles.
 
 | TIPO | NOMBRE| REPOSITORIO |
 | :------------ |:---------------:| -----:|
 | Web | Ghost	| https://github.com/TryGhost/Ghost |
-| Móvil |	kouchat |	https://github.com/blurpy/kouchat-android |
-| Móvil |	MyExpenses |	https://github.com/mtotschnig/MyExpenses |
+| Móvil | kouchat | https://github.com/blurpy/kouchat-android |
+| Móvil | MyExpenses | https://github.com/mtotschnig/MyExpenses |
 
 El proyecto esta estimado a ejecutarse en 5 Sprints (cada Sprint se conforma de 3 MicroSprint). Al cierre de cada MicroSprint se documentará las evidencias de trabajo (artefactos, decisiones, etc).
 
