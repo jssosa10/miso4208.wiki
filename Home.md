@@ -11,7 +11,28 @@ Damos la bienvenida al Wiki  del proyecto grupal para la materia MISO4208 Prueba
 
 Esta Wiki tiene propósitos académicos.
 
-## Integrantes
+# Proyecto
+Diseñar una aplicación que permita automatizar procesos de pruebass automáticas tanto a apps *web* como *mobile*
+
+Para validar su funcionamiento hemos seleccionados tres proyectos piloto que representan una aplicacion web y dos móviles.
+
+| TIPO | NOMBRE| REPOSITORIO |
+| :------------ |:---------------:| -----:|
+| Web | Ghost	| https://github.com/TryGhost/Ghost |
+| Móvil |	MyExpenses |	https://github.com/mtotschnig/MyExpenses |
+| Móvil |	kouchat |	https://github.com/blurpy/kouchat-android |
+
+El proyecto esta estimado a ejecutarse en 5 Sprints (cada Sprint se conforma de 3 MicroSprint).
+
+## Spring 1
+
+### MicroSpring 1
+* [Pruebas Exploratorias Ghots](https://github.com/jssosa10/miso4208/wiki/Estrategia-de-pruebas-Ghots)
+* [Pruebas Exploratorias kouChat](https://github.com/jssosa10/miso4208/wiki/Estrategia-de-pruebas-kouChat)
+* [Pruebas Exploratorias MyExpenses](https://github.com/jssosa10/miso4208/wiki/Estrategia-de-pruebas-MyExpenses)
+
+
+# Integrantes
 ![](https://raw.github.com/jssosa10/miso4208/master/src/common/images/angela-bio.jpg)
 ![](https://raw.github.com/jssosa10/miso4208/master/src/common/images/javier-bio.jpg)
 ![](https://raw.github.com/jssosa10/miso4208/master/src/common/images/ramiro-bio.jpg)
@@ -30,20 +51,4 @@ Nuestros colaboradores son cuatro estudiantes de la Universidad de los Andes
 - [x] Juan Sebastian Sosa
     - Estudiante MISIS
     - Fortalezas en frontend 👨🏻‍💻
-
-## Proyecto
-Diseñar una aplicación que permita automatizar procesos de pruebass automáticas tanto a apps *web* como *mobile*
-
-Para validar su funcionamiento hemos seleccionados tres proyectos piloto que representan una aplicacion web y dos móviles.
-
-| TIPO | NOMBRE| REPOSITORIO |
-| :------------ |:---------------:| -----:|
-| Web | Ghost	| https://github.com/TryGhost/Ghost |
-| Móvil |	MyExpenses |	https://github.com/mtotschnig/MyExpenses |
-| Móvil |	kouchat |	https://github.com/blurpy/kouchat-android |
-
-El proyecto esta estimado a ejecutarse en 5 Sprints (cada Sprint se conforma de 3 MicroSprint).
-
-
-
 
