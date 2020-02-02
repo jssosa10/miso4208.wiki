@@ -40,7 +40,7 @@ El proyecto esta estimado a ejecutarse en 5 Sprints (cada Sprint se conforma de 
 
 Nuestros colaboradores son cuatro estudiantes de la Universidad de los Andes
 - [x] Angela Patricia Anaya Castañeda:
-    - Estudiante MISO
+    - Estudiante MATI
     - Fortalezas en Back-end / Java 👩🏻‍💻
 - [x] Javier Alexander Perez Arevalo
     - Estudiante MATI
