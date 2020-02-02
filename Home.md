@@ -14,7 +14,7 @@ Esta Wiki tiene propósitos académicos.
 # Proyecto
 Diseñar una aplicación que permita automatizar procesos de pruebass automáticas tanto a apps *web* como *mobile*
 
-Para validar su funcionamiento hemos seleccionados tres proyectos piloto que representan una aplicacion web y dos móviles.
+Para validar su funcionamiento hemos seleccionados tres proyectos que representan una aplicación web y dos móviles.
 
 | TIPO | NOMBRE| REPOSITORIO |
 | :------------ |:---------------:| -----:|
@@ -22,9 +22,9 @@ Para validar su funcionamiento hemos seleccionados tres proyectos piloto que rep
 | Móvil |	kouchat |	https://github.com/blurpy/kouchat-android |
 | Móvil |	MyExpenses |	https://github.com/mtotschnig/MyExpenses |
 
-El proyecto esta estimado a ejecutarse en 5 Sprints (cada Sprint se conforma de 3 MicroSprint).
+El proyecto esta estimado a ejecutarse en 5 Sprints (cada Sprint se conforma de 3 MicroSprint). Al cierre de cada MicroSprint se documentará las evidencias de trabajo (artefactos, decisiones, etc).
 
-## Sprint 1
+## Sprint 1 (_En curso_)
 
 ### MicroSprint 1
 * [Pruebas Exploratorias Ghost](https://github.com/jssosa10/miso4208/wiki/Estrategia-de-pruebas-Ghost)
