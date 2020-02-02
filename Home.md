@@ -24,9 +24,9 @@ Para validar su funcionamiento hemos seleccionados tres proyectos piloto que rep
 
 El proyecto esta estimado a ejecutarse en 5 Sprints (cada Sprint se conforma de 3 MicroSprint).
 
-## Spring 1
+## Sprint 1
 
-### MicroSpring 1
+### MicroSprint 1
 * [Pruebas Exploratorias Ghots](https://github.com/jssosa10/miso4208/wiki/Estrategia-de-pruebas-Ghots)
 * [Pruebas Exploratorias kouChat](https://github.com/jssosa10/miso4208/wiki/Estrategia-de-pruebas-kouChat)
 * [Pruebas Exploratorias MyExpenses](https://github.com/jssosa10/miso4208/wiki/Estrategia-de-pruebas-MyExpenses)
