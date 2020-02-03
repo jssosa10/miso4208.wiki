@@ -4,7 +4,7 @@ El proyecto esta estimado a ejecutarse en 5 Sprints (cada Sprint se conforma de 
 
 La bitácora mostrará las acciones de la mas reciente (de primeras) a la mas antigua (de últimas)
 
-# BITÁCORA
+# BITÁCORA DEL GRUPO
 
 ## Sprint 1 (_En curso_)
 
