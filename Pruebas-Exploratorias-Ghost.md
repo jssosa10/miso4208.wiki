@@ -24,6 +24,16 @@ Se instalo ghots localmente en Windows 10 y Linux, para este sistema se tuvo en 
 ### Pantallazo de ejecucion de ghost localmente
 ![](https://github.com/jssosa10/miso4208/blob/master/src/common/setup_app/ghost/ghost.PNG)
 
+## Linux (Ubuntu 18.04)
+### Pantallazo de version de Node.js y Npm
+![](https://github.com/jssosa10/miso4208/blob/master/src/common/setup_app/ghost/nodeynpm_linux.PNG)
+
+### Pantallazo de instalacion de ghost
+![](https://github.com/jssosa10/miso4208/blob/master/src/common/setup_app/ghost/install_ghost_linux.PNG)
+
+### Pantallazo de ejecucion de ghost localmente
+![](https://github.com/jssosa10/miso4208/blob/master/src/common/setup_app/ghost/ghost_linux.PNG)
+
 # Pruebas Exploratorias
 
 
