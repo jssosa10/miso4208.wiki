@@ -40,15 +40,18 @@ El proyecto esta estimado a ejecutarse en 5 Sprints (cada Sprint se conforma de 
 
 Nuestros colaboradores son cuatro estudiantes de la Universidad de los Andes
 - [x] Angela Patricia Anaya Castañeda:
-    - Estudiante MATI
+    - Estudiante MATI - 201510682
     - Fortalezas en Back-end / Java 👩🏻‍💻
+    - ap.anaya10@uniandes.edu.co
 - [x] Javier Alexander Perez Arevalo
-    - Estudiante MATI
+    - Estudiante MATI - 201811140
     - Fortalezas en Android / Java 👨🏻‍💻
+    - ja.pereza@uniandes.edu.co
 - [x] Ramiro Vargas Salas
-    - Estudiante MISO
+    - Estudiante MISO - 201910642
     - Fortalezas en Back-end / Java 👨🏻‍💻
+    - r.vargas@uniandes.edu.co
 - [x] Juan Sebastian Sosa
-    - Estudiante MISIS
+    - Estudiante MISIS - 201425255
     - Fortalezas en frontend 👨🏻‍💻
-
+    - js.sosa10@uniandes.edu.co
