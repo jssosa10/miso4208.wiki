@@ -17,7 +17,7 @@ Diseñar una aplicación que permita automatizar procesos de pruebas automática
 
 Para validar su funcionamiento hemos seleccionados tres proyectos que representan una aplicación web y dos móviles.
 
-| TIPO | NOMBRE| REPOSITORIO |
+| TIPO | NOMBRE| REPOSITORIO EXTERNO|
 | :------------ |:---------------:| -----:|
 | Web | Ghost	| https://github.com/TryGhost/Ghost |
 | Móvil | kouchat | https://github.com/blurpy/kouchat-android |
