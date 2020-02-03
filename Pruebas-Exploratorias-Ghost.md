@@ -44,7 +44,7 @@ Se instalo ghots localmente en Windows 10 y Linux, para este sistema se tuvo en 
 
 ## Audit
 
-![](https://github.com/jssosa10/miso4208/blob/master/src/common/setup_app/ghost/AuditGhost.pdf)
+[Audit report Google Lighthouse](https://github.com/jssosa10/miso4208/blob/master/src/common/setup_app/ghost/AuditGhost.pdf)
 
 
 
