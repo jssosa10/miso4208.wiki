@@ -2,11 +2,11 @@
 
 El proyecto esta estimado a ejecutarse en 5 Sprints (cada Sprint se conforma de 3 MicroSprint). Al cierre de cada MicroSprint se documentará las evidencias de trabajo (artefactos, decisiones, etc).
 
-#BITÁCORA
+# BITÁCORA
 
 ## Sprint 1 (_En curso_)
 
-# MicroSprint 1
+### MicroSprint 1
 
 ***
 *Creación repositorio Domingo 26 de Enero 2020:*
