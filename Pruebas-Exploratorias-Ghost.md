@@ -41,6 +41,9 @@ Se instalo ghots localmente en Windows 10 y Linux, para este sistema se tuvo en 
 
 ## Linux (Ubuntu 18.04)
 
+### Exploración
+
+![](https://github.com/jssosa10/miso4208/blob/master/src/common/setup_app/ghost/exp_ghost_linux.gif)
 
 
 
