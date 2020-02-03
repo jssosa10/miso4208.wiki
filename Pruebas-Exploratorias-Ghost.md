@@ -36,6 +36,11 @@ Se instalo ghots localmente en Windows 10 y Linux, para este sistema se tuvo en 
 
 # Pruebas Exploratorias
 
+## Windows 10
+
+
+## Linux (Ubuntu 18.04)
+
 
 
 
