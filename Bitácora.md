@@ -1,10 +1,8 @@
 ![](https://raw.github.com/jssosa10/miso4208/master/src/common/images/logo-uniandes.png)
 
-El proyecto esta estimado a ejecutarse en 5 Sprints (cada Sprint se conforma de 3 MicroSprint). Al cierre de cada MicroSprint se documentará las evidencias de trabajo (artefactos, decisiones, etc).
+# BITÁCORA DEL GRUPO
 
 La bitácora mostrará las acciones de la mas reciente (de primeras) a la mas antigua (de últimas)
-
-# BITÁCORA DEL GRUPO
 
 ## Sprint 1 (_En curso_)
 
@@ -30,7 +28,15 @@ Distribuimos el registro de las pruebas de humo entre los integrantes del equipo
 **Reunión virtual Martes 28 de Enero 2020:**
 
 Dimos a conocer las habilidades de cada integrante y revisamos en conjunto que aplicaciones considerábamos idóneas para probar.
-Queda en tarea de todos revisar las aplicaciones elegidas (web -> Ghost ; movil -> kouChat ; movil - MyExpenses)
+Queda en tarea de todos revisar las aplicaciones elegidas:
+
+Para validar su funcionamiento hemos seleccionados tres proyectos que representan una aplicación web y dos móviles.
+
+| TIPO | NOMBRE| REPOSITORIO EXTERNO|
+| :------------ |:---------------:| -----:|
+| Web | Ghost	| https://github.com/TryGhost/Ghost |
+| Móvil | kouchat | https://github.com/blurpy/kouchat-android |
+| Móvil | MyExpenses | https://github.com/mtotschnig/MyExpenses |
 ***
 
 **Creación repositorio Domingo 26 de Enero 2020:**
