@@ -10,7 +10,7 @@ En el diagrama observamos la arquitectura de la funcionalidad principal del envi
 Luego otro componente encargado de escuchar los mensajes los traslada a el controller quien a su vez se encarga de enviar los mensajes a los dispositivos necesarios.
 Esta funcionalidad es serverless el componente controller no necesita de un servidor para el envio de mensajes si no q los hace directamente a los usuarios por medio de interfaces de red.
 
-![Aplicacion chat principal](https://github.com/jssosa10/miso4208/blob/master/src/common/images/Kouchat2.png)
+![Aplicacion chat principal](https://github.com/jssosa10/miso4208/blob/master/src/common/images/Kouchat2.png=100x20)
 
 # Contexto de ejecución del proceso de pruebas
 
