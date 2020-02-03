@@ -15,7 +15,7 @@ Esta Wiki tiene propósitos académicos.
 # Proyecto
 Diseñar una aplicación que permita automatizar procesos de pruebas automáticas tanto a apps *web* como *mobile*
 
-El proyecto esta estimado a ejecutarse en 5 Sprints (cada Sprint se conforma de 3 MicroSprint). Al cierre de cada MicroSprint se documentará las evidencias de trabajo (artefactos, decisiones, etc). No olvide consultar nuestra [bitácora](https://github.com/jssosa10/miso4208/wiki) para consultar a mayor detalle el trabajo en equipo.
+El proyecto esta estimado a ejecutarse en 5 Sprints (cada Sprint se conforma de 3 MicroSprint). Al cierre de cada MicroSprint se documentará las evidencias de trabajo (artefactos, decisiones, etc). No olvide consultar nuestra [bitácora](https://github.com/jssosa10/miso4208/wiki/Bitácora) para consultar a mayor detalle el trabajo en equipo.
 
 ## Sprint 1 (_En curso_)
 
