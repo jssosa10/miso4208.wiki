@@ -2,6 +2,8 @@
 
 El proyecto esta estimado a ejecutarse en 5 Sprints (cada Sprint se conforma de 3 MicroSprint). Al cierre de cada MicroSprint se documentará las evidencias de trabajo (artefactos, decisiones, etc).
 
+La bitácora mostrará las acciones de la mas reciente (de primeras) a la mas antigua (de últimas)
+
 # BITÁCORA
 
 ## Sprint 1 (_En curso_)
@@ -9,25 +11,29 @@ El proyecto esta estimado a ejecutarse en 5 Sprints (cada Sprint se conforma de 
 ### MicroSprint 1
 
 ***
-*Creación repositorio Domingo 26 de Enero 2020:*
 
-Juan Sosa crea el repositorio y reparte las invitaciones a los demás miembros.
-Queda en tarea de todos leer el enunciado del proyecto y revisar sus aplicaciones para postular como las definitivas del grupo.
+**Consolidar evidencias MicroSprint 01 Sprint 01 Domingo 02 de Febrero 2020**
+
+Finalmente se hace la rama master con el README.md del repo del grupo. Se hace la estructura de la Wiki y se registran las evidencias de las pruebas de humo
 ***
-*Reunión virtual Martes 28 de Enero 2020:*
+
+**Reunión virtual Viernes 31 de Enero 2020:**
+
+Se empieza a dialogar como debería ser la estructura del Wiki. Cada integrante sigue con sus pruebas de humo
+***
+
+**Reunión virtual Jueves 30 de Enero 2020:**
+
+Distribuimos el registro de las pruebas de humo entre los integrantes del equipo
+***
+
+**Reunión virtual Martes 28 de Enero 2020:**
 
 Dimos a conocer las habilidades de cada integrante y revisamos en conjunto que aplicaciones considerábamos idóneas para probar.
 Queda en tarea de todos revisar las aplicaciones elegidas (web -> Ghost ; movil -> kouChat ; movil - MyExpenses)
 ***
-*Reunión virtual Jueves 30 de Enero 2020:*
 
-Distribuimos el registro de las pruebas de humo entre los integrantes del equipo
-***
-*Reunión virtual Viernes 31 de Enero 2020:*
-
-Se empieza a dialogar como debería ser la estructura del Wiki. Cada integrante sigue con sus pruebas de humo
-***
-*Consolidar evidencias MicroSprint 01 - Sprint 01 Domingo 02 de Febrero 2020*
-
-Finalmente se hace la rama master con el README.md del repo del grupo. Se hace la estructura de la Wiki y se registran las evidencias de las pruebas de humo
+**Creación repositorio Domingo 26 de Enero 2020:**
+Juan Sosa crea el repositorio y reparte las invitaciones a los demás miembros.
+Queda en tarea de todos leer el enunciado del proyecto y revisar sus aplicaciones para postular como las definitivas del grupo.
 ***
