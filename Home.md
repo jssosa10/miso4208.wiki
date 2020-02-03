@@ -15,15 +15,7 @@ Esta Wiki tiene propósitos académicos.
 # Proyecto
 Diseñar una aplicación que permita automatizar procesos de pruebas automáticas tanto a apps *web* como *mobile*
 
-Para validar su funcionamiento hemos seleccionados tres proyectos que representan una aplicación web y dos móviles.
-
-| TIPO | NOMBRE| REPOSITORIO EXTERNO|
-| :------------ |:---------------:| -----:|
-| Web | Ghost	| https://github.com/TryGhost/Ghost |
-| Móvil | kouchat | https://github.com/blurpy/kouchat-android |
-| Móvil | MyExpenses | https://github.com/mtotschnig/MyExpenses |
-
-El proyecto esta estimado a ejecutarse en 5 Sprints (cada Sprint se conforma de 3 MicroSprint). Al cierre de cada MicroSprint se documentará las evidencias de trabajo (artefactos, decisiones, etc).
+El proyecto esta estimado a ejecutarse en 5 Sprints (cada Sprint se conforma de 3 MicroSprint). Al cierre de cada MicroSprint se documentará las evidencias de trabajo (artefactos, decisiones, etc). No olvide consultar nuestra [bitácora](https://github.com/jssosa10/miso4208/wiki) para consultar a mayor detalle el trabajo en equipo.
 
 ## Sprint 1 (_En curso_)
 
@@ -31,7 +23,6 @@ El proyecto esta estimado a ejecutarse en 5 Sprints (cada Sprint se conforma de 
 * [Pruebas Exploratorias Ghost](https://github.com/jssosa10/miso4208/wiki/Pruebas-Exploratorias-Ghost)
 * [Pruebas Exploratorias kouChat](https://github.com/jssosa10/miso4208/wiki/Pruebas-Exploratorias-kouChat)
 * [Pruebas Exploratorias MyExpenses](https://github.com/jssosa10/miso4208/wiki/Pruebas-Exploratorias-MyExpenses)
-
 
 # Integrantes
 ![](https://raw.github.com/jssosa10/miso4208/master/src/common/images/angela-bio.jpg)
