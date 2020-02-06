@@ -5,17 +5,8 @@
 La bitácora mostrará las acciones de la mas reciente (de primeras) a la mas antigua (de últimas)
 
 ## Sprint 1 (_En curso_)
+
 ### MicroSprint 2
-
-***
-
-**Consolidar evidencias MicroSprint 01 Sprint 01 Domingo 02 de Febrero 2020**
-
-Finalmente se hace la rama master con el README.md del repo del grupo. Se hace la estructura de la Wiki y se registran las evidencias de las pruebas de humo
-***
-
-
-### MicroSprint 1
 
 ***
 
@@ -26,6 +17,18 @@ Se revisó el material sobre estrategias de pruebas.
 Se planificó el trabajo para el resto del microSprint.
 
 El viernes consolidaremos los entregables.
+***
+
+
+
+### MicroSprint 1
+
+
+***
+
+**Consolidar evidencias MicroSprint 01 Sprint 01 Domingo 02 de Febrero 2020**
+
+Finalmente se hace la rama master con el README.md del repo del grupo. Se hace la estructura de la Wiki y se registran las evidencias de las pruebas de humo
 ***
 
 **Reunión virtual Viernes 31 de Enero 2020:**
