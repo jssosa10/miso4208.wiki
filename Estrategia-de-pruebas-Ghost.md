@@ -10,9 +10,11 @@ Se realizan pruebas exploratorias para conocer la herramienta y el contexto en q
 Se utilizaran recursos propios como equipos de computo propias de los integrantes del grupo y herramientas Open Source para la ejecución de pruebas exploratorias y pruebas automatizadas.
 
 * Tiempo disponible
-Se estima que esta aplicación puede tomar 20 horas/hombre de esfuerzo para validar su funcionalidad a través de pruebas manuales y 20 horas/hombre de pruebas  End2End.
+Se estima que esta aplicación puede tomar 20 horas/hombre de esfuerzo para validar su funcionalidad a través de pruebas manuales y 20 horas/hombre de pruebas automatizadas End2End.
 
 * herramientas a usar
+Para despliegue de la aplicacion se requiere nodeJs
+se determina que la herramienta de pruebas para pruebas tipo End2End  
 
 * Funcional o no funcional?
 las pruebas serán a nivel funcional y a nivel no funcional se ha previsto revisar tiempos de ejecución mas óptimos para dicha aplicación y sus usuarios.
