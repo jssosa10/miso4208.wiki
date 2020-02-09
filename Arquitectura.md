@@ -2,6 +2,8 @@
 
 # Diagrama de componentes
 
+![](https://github.com/jssosa10/miso4208/blob/master/src/common/images/Architecture/Diagrama de Componentes.svg)
+
 # Diagrama de despliegue
 
 # Diagrama modelo de datos
