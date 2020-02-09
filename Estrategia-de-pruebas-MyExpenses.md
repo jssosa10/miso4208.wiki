@@ -33,6 +33,6 @@ A este corte las pruebas serán de tipo manuales (smoke) / End2End desde un nive
 
 |         | Aceptación | Sistema | Integración | Unitaria |
 |---------|:----------:|:-------:|:-----------:|:--------:|
-| Smoke   |            |   [x]   |             |          |
-| End2End |    [x]     |   [x]   |             |          |
+| Smoke   |            |   ✔️   |             |          |
+| End2End |     ✔️     |    ✔️  |             |          |
 |         |            |         |             |          |
