@@ -27,4 +27,10 @@ Las funcionalidades encontradas de los posibles flujos probar fueron encontradas
 
 # Tipos y niveles de pruebas
 
-A este corte las pruebas serán de tipo manuales (smoke) / End2End  
+A este corte las pruebas serán de tipo manuales (smoke) / End2End desde un nivel de pruebas aceptación / sistema
+
+|         | Aceptación | Sistema | Integración | Unitaria |
+|---------|:----------:|:-------:|:-----------:|:--------:|
+| Smoke   |            |   [x]   |             |          |
+| End2End |    [x]     |   [x]   |             |          |
+|         |            |         |             |          |
