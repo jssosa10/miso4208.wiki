@@ -1,11 +1,12 @@
-## HOME
-## BITÁCORA
+## [HOME](https://github.com/jssosa10/miso4208/wiki)
+## [BITÁCORA](https://github.com/jssosa10/miso4208/)
 ## SPRINT 1 (_En curso_)
 ### MicroSprint 2
-+ Estrategia de pruebas A
-+ Estrategia de pruebas B
-+ Estrategia de pruebas C
++ [[Arquitectura]]
++ [[Estrategia de pruebas Ghost]]
++ [[Estrategia de pruebas kouChat]]
++ [[Estrategia de pruebas MyExpenses]]
 ### MicroSprint 1
- + Pruebas exploratorias A
- + Pruebas exploratorias B
- + Pruebas exploratorias C
+ + [[Pruebas Exploratorias Ghost]]
+ + [[Pruebas Exploratorias kouChat]]
+ + [[Pruebas Exploratorias MyExpenses]]
