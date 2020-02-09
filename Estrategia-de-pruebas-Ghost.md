@@ -1,10 +1,10 @@
 # Descripción
 
 # Contexto
--Presupuesto
--tiempo disponible
--herramientas a usar
--Funcional o no funcional?
+* Presupuesto
+* tiempo disponible
+* herramientas a usar
+* Funcional o no funcional?
 
 # Objetivos
 
