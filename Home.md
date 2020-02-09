@@ -19,16 +19,16 @@ El proyecto esta estimado a ejecutarse en 5 Sprints (cada Sprint se conforma de 
 
 ## Sprint 1 (_En curso_)
 
-### MicroSprint 1
-* [Pruebas Exploratorias Ghost](https://github.com/jssosa10/miso4208/wiki/Pruebas-Exploratorias-Ghost)
-* [Pruebas Exploratorias kouChat](https://github.com/jssosa10/miso4208/wiki/Pruebas-Exploratorias-kouChat)
-* [Pruebas Exploratorias MyExpenses](https://github.com/jssosa10/miso4208/wiki/Pruebas-Exploratorias-MyExpenses)
-
 ### MicroSprint 2
-* [[Estrategia de pruebas Ghost]]
-* [[Estrategia de pruebas kouChat]]
-* [[Estrategia de pruebas MyExpenses]]
-* [[Arquitectura]]
++ [[Arquitectura]]
++ [[Estrategia de pruebas Ghost]]
++ [[Estrategia de pruebas kouChat]]
++ [[Estrategia de pruebas MyExpenses]]
+
+### MicroSprint 1
+ + [[Pruebas Exploratorias Ghost]]
+ + [[Pruebas Exploratorias kouChat]]
+ + [[Pruebas Exploratorias MyExpenses]]
 
 # Integrantes
 ![](https://raw.github.com/jssosa10/miso4208/master/src/common/images/angela-bio.jpg)
