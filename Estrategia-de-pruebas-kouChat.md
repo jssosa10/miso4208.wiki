@@ -40,7 +40,6 @@ El objetivo para esta app se divide entre requisitos funcionales y no funcionale
 # Tipos y niveles de pruebas
 Para la funcionalidad principal de envió de mensajes.
 
-* Unidad: pruebas unitarias entre los componentes de la app , solo servicios no interfaz
+* Exploratorias (Smoke test): Pruebas exploratorias iniciales de la funcionalidad básica de la aplicación
 * Integracion: Pruebas entre varios servicios que se comuniquen en la app (Ej: eventos con el componente de red)
-* Sistema: Prueba de todo el flujo de envió de mensajes también con archivos
-* Aceptacion: Prueba con usuario final desde la aplicacion intercambiendo mensajes entre varios usuarios
+* End to End: Pruebas completa de envió de mensajes y archivos
