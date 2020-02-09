@@ -2,13 +2,14 @@
 
 # BITACORA
 
-# Sprint 1
+# SPRINT 1
+
 ## MicroSprint 2
-### Estrategia de pruebas A
-### Estrategia de pruebas B
-### Estrategia de pruebas C
++ Estrategia de pruebas A
++ Estrategia de pruebas B
++ Estrategia de pruebas C
 
 ## MicroSprint 1
-### Pruebas exploratorias A
-### Pruebas exploratorias B
-### Pruebas exploratorias C
+ + Pruebas exploratorias A
+ + Pruebas exploratorias B
+ + Pruebas exploratorias C
