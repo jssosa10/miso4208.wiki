@@ -2,7 +2,9 @@
 
 # Descripción
 
-Una vez realizada la 
+Una vez realizada la exploración de MyExpenses se pudo determinar que se superaron las pruebas de humo y es posible unas pruebas de mayor robustez que permitan reportar una aceptación de la funcionalidad contenida.
+
+Es así que se debe posibilitar realizar unas pruebas End2End donde se pueda automatizar gran parte de esta (dado que es muy costosa de ejecutar por cada nueva versión del producto)
 
 # Contexto
 * Presupuesto
