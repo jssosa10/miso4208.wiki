@@ -1,5 +1,5 @@
 ## [HOME](https://github.com/jssosa10/miso4208/wiki)
-## [BITÁCORA](https://github.com/jssosa10/miso4208/)
+## [BITÁCORA](https://github.com/jssosa10/miso4208/wiki/Bit%C3%A1cora)
 ## Sprint 1 (_En curso_)
 ### MicroSprint 2
 + [[Arquitectura]]
