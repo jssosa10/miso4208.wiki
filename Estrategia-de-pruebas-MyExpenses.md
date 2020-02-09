@@ -1,13 +1,30 @@
+![](https://raw.github.com/jssosa10/miso4208/master/src/common/images/logo-uniandes.png)
+
 # Descripción
+
+Una vez realizada la 
 
 # Contexto
 * Presupuesto
-* tiempo disponible
-* herramientas a usar
+
+   Se estima que esta aplicación puede tomar 40 horas / hombre de esfuerzo para validar su funcionalidad a través de pruebas manuales End2End dado los posibles flujos encontrados en la exploración inicial
+
+* Herramientas a usar
+
+   Para desarrollar pruebas end2End en esta aplicacion Android se candidatiza el framework Espresso
+
 * Funcional o no funcional?
+
+   La pruebas inicialmente serán funcionales al ser exploratorias y End2End.
 
 # Objetivos
 
++ Validar la funcionalidad desde un nivel de pruebas aceptación / sistema
+
 # Funcionalidades
 
+Las funcionalidades encontradas de los posibles flujos probar fueron encontradas en la [[Pruebas Exploratorias MyExpenses]
+
 # Tipos y niveles de pruebas
+
+A este corte las pruebas serán de tipo manuales (smoke) / End2End  
