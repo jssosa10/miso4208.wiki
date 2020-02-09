@@ -7,10 +7,15 @@ Se realizan pruebas exploratorias para conocer la herramienta y el contexto en q
 
 # Contexto
 * Presupuesto
-* tiempo disponible
+Se utilizaran recursos propios como equipos de computo propias de los integrantes del grupo y herramientas Open Source para la ejecución de pruebas exploratorias y pruebas automatizadas.
+
+* Tiempo disponible
+Se estima que esta aplicación puede tomar 20 horas/hombre de esfuerzo para validar su funcionalidad a través de pruebas manuales y 20 horas/hombre de pruebas  End2End.
+
 * herramientas a usar
+
 * Funcional o no funcional?
-las pruebas serán a nivel funcional a nivel no funcional se ha previsto revisar tiempos de ejecución mas optimos para dicha aplicacion y sus usuarios.
+las pruebas serán a nivel funcional y a nivel no funcional se ha previsto revisar tiempos de ejecución mas óptimos para dicha aplicación y sus usuarios.
 
 # Objetivos
 
