@@ -1,61 +1,58 @@
 ![](https://raw.github.com/jssosa10/miso4208/master/src/common/images/logo-uniandes.png)
 
-# BITÁCORA DEL GRUPO
-
 La bitácora mostrará las acciones de la mas reciente (de primeras) a la mas antigua (de últimas)
 
 ## Sprint 1 (_En curso_)
 
 ### MicroSprint 2
 
+* **Reunión virtual Miercoles 5 de Febrero 2020:**
+
+   Se dieron ideas sobre la arquitectura de solución y se planeo buscar el profesor para conseguir feedback sobre esta.
+
+   Se revisó el material sobre estrategias de pruebas.
+
+   Se planificó el trabajo para el resto del microSprint.
+
+   El viernes consolidaremos los entregables.
+
 ***
-
-**Reunión virtual Miercoles 5 de Febrero 2020:**
-
-Se dieron ideas sobre la arquitectura de solución y se planeo buscar el profesor para conseguir feedback sobre esta.
-Se revisó el material sobre estrategias de pruebas.
-Se planificó el trabajo para el resto del microSprint.
-
-El viernes consolidaremos los entregables.
-***
-
-
-
 ### MicroSprint 1
 
+* **Consolidar evidencias MicroSprint 01 Sprint 01 Domingo 02 de Febrero 2020**
 
-***
+   Finalmente se hace la rama master con el README.md del repo del grupo. Se hace la estructura de la Wiki y se registran las evidencias de las pruebas de humo.
 
-**Consolidar evidencias MicroSprint 01 Sprint 01 Domingo 02 de Febrero 2020**
 
-Finalmente se hace la rama master con el README.md del repo del grupo. Se hace la estructura de la Wiki y se registran las evidencias de las pruebas de humo
-***
+* **Reunión virtual Viernes 31 de Enero 2020:**
 
-**Reunión virtual Viernes 31 de Enero 2020:**
+   Se empieza a dialogar como debería ser la estructura del Wiki. Cada integrante sigue con sus pruebas de humo
 
-Se empieza a dialogar como debería ser la estructura del Wiki. Cada integrante sigue con sus pruebas de humo
-***
 
-**Reunión virtual Jueves 30 de Enero 2020:**
+* **Reunión virtual Jueves 30 de Enero 2020:**
 
-Distribuimos el registro de las pruebas de humo entre los integrantes del equipo
-***
+   Distribuimos el registro de las pruebas de humo entre los integrantes del equipo
 
-**Reunión virtual Martes 28 de Enero 2020:**
 
-Dimos a conocer las habilidades de cada integrante y revisamos en conjunto que aplicaciones considerábamos idóneas para probar.
-Queda en tarea de todos revisar las aplicaciones elegidas:
+* **Reunión virtual Martes 28 de Enero 2020:**
 
-Para validar su funcionamiento hemos seleccionados tres proyectos que representan una aplicación web y dos móviles.
+   Dimos a conocer las habilidades de cada integrante y revisamos en conjunto que aplicaciones considerábamos idóneas para probar.
 
-| TIPO | NOMBRE| REPOSITORIO EXTERNO|
-| :------------ |:---------------:| -----:|
-| Web | Ghost	| https://github.com/TryGhost/Ghost |
-| Móvil | kouchat | https://github.com/blurpy/kouchat-android |
-| Móvil | MyExpenses | https://github.com/mtotschnig/MyExpenses |
-***
+   Queda en tarea de todos revisar las aplicaciones elegidas:
 
-**Creación repositorio Domingo 26 de Enero 2020:**
-Juan Sosa crea el repositorio y reparte las invitaciones a los demás miembros.
-Queda en tarea de todos leer el enunciado del proyecto y revisar sus aplicaciones para postular como las definitivas del grupo.
+   Para validar su funcionamiento hemos seleccionados tres proyectos que representan una aplicación web y dos móviles.
+
+   | TIPO | NOMBRE| REPOSITORIO EXTERNO|
+   | :------------ |:---------------:| -----:|
+   | Web | Ghost	| https://github.com/TryGhost/Ghost |
+   | Móvil | kouchat | https://github.com/blurpy/kouchat-android |
+   | Móvil | MyExpenses | https://github.com/mtotschnig/MyExpenses |
+
+
+* **Creación repositorio Domingo 26 de Enero 2020:**
+
+   Juan Sosa crea el repositorio y reparte las invitaciones a los demás miembros.
+
+   Queda en tarea de todos leer el enunciado del proyecto y revisar sus aplicaciones para postular como las definitivas del grupo.
+
 ***
