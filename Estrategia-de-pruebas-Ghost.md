@@ -23,8 +23,14 @@ Para despliegue de la aplicación se requiere nodeJS y el paquete npm, para la b
 las pruebas serán a nivel funcional y a nivel no funcional se ha previsto revisar tiempos de ejecución mas óptimos para dicha aplicación y sus usuarios.
 
 # Objetivos
- crear un Probar los flujos de ejecución de la aplicación de comienzo a fin. 
+ crear un sistema con la capacidad de probar todos los flujos de ejecución de la aplicación ghost de comienzo a fin.
 
 # Funcionalidades
+ * Editar paginas
+ * Seleccionar plantilla
+ * Personalizar Pagina
+ * Agregar contenido
+ * Publicar pagina
+
 
 # Tipos y niveles de pruebas
