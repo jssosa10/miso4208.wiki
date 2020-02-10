@@ -13,3 +13,6 @@ Cuando un usuario nos envia un nuevo mensaje nos llega la notificación a la ban
 
 ![Noti](https://github.com/jssosa10/miso4208/blob/master/src/common/images/Screenshot_2020-02-09-20-20-17-066_net.usikkert.kouchat.android.png)
 ![Noti2](https://github.com/jssosa10/miso4208/blob/master/src/common/images/Screenshot_2020-02-09-20-20-09-774_net.usikkert.kouchat.android.png)
+
+Podemos cambiar nuestro estado para que no nos lleguen mas mensajes asi como poder cambiar el tema de la conversación
+![Away](https://github.com/jssosa10/miso4208/blob/master/src/common/images/Screenshot_2020-02-09-20-26-37-050_net.usikkert.kouchat.android.png)
