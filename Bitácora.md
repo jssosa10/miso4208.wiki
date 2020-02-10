@@ -6,6 +6,8 @@ La bitácora mostrará las acciones de la mas reciente (de primeras) a la mas an
 
 ### MicroSprint 2
 
+[![Sprint 1 - Avance](https://img.youtube.com/vi/GdAUQSyxAPk/0.jpg)](https://youtu.be/GdAUQSyxAPk "Sprint 1 - Avance")
+
 * **Reunión virtual Miercoles 5 de Febrero 2020:**
 
    Se dieron ideas sobre la arquitectura de solución y se planeo buscar el profesor para conseguir feedback sobre esta.
