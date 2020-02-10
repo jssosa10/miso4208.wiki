@@ -16,3 +16,5 @@ Cuando un usuario nos envia un nuevo mensaje nos llega la notificación a la ban
 
 Podemos cambiar nuestro estado para que no nos lleguen mas mensajes asi como poder cambiar el tema de la conversación
 ![Away](https://github.com/jssosa10/miso4208/blob/master/src/common/images/Screenshot_2020-02-09-20-26-37-050_net.usikkert.kouchat.android.png)
+Llegan mensajes de notificaciones en el chat principal cuando se actualize la conversación
+![Changing](https://github.com/jssosa10/miso4208/blob/master/src/common/images/Screenshot_2020-02-09-20-27-12-250_net.usikkert.kouchat.android.png) 
