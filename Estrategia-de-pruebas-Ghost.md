@@ -23,7 +23,7 @@ Para despliegue de la aplicación se requiere nodeJS y el paquete npm, para la b
 Las pruebas serán a nivel funcional y a nivel no funcional se ha previsto revisar tiempos de ejecución mas óptimos para dicha aplicación y sus usuarios.
 
 # Objetivos
- Crear un sistema con la capacidad de probar todos los flujos de ejecución de la aplicación ghost de comienzo a fin.
+ Crear un sistema con la capacidad de probar todos los flujos de ejecución de la aplicación ghost de comienzo a fin, validando los requisitos funcionales y a nivel no funcional tiempos de ejecución.
 
 # Funcionalidades
  * Editar paginas
@@ -31,7 +31,8 @@ Las pruebas serán a nivel funcional y a nivel no funcional se ha previsto revis
  * Personalizar Pagina
  * Agregar contenido
  * Publicar pagina
+ * Conexión a base de datos
 
 
 # Tipos y niveles de pruebas
-Las pruebas serán tipo End2End para probar todo el sistema de principio a fin y de aceptación.
+Las pruebas serán tipo End2End para probar todo el sistema de principio a fin y como pruebas de aceptación. Adicional pruebas manuales en los casos requeridos.
