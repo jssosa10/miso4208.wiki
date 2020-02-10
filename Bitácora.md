@@ -6,9 +6,17 @@ La bitácora mostrará las acciones de la mas reciente (de primeras) a la mas an
 
 ### MicroSprint 2
 
-[![Sprint 1 - Avance](https://img.youtube.com/vi/GdAUQSyxAPk/0.jpg)](https://youtu.be/GdAUQSyxAPk "Sprint 1 - Avance")
+* **Consolidar evidencias MicroSprint 02 Sprint 01 Domingo 09 de Febrero 2020:**
 
-* **Reunión virtual Miercoles 5 de Febrero 2020:**
+   Se registran las evidencias trabajadas en grupo y se procede a grabar el vídeo de avance:
+
+   [![Sprint 1 - Avance](https://img.youtube.com/vi/GdAUQSyxAPk/0.jpg)](https://youtu.be/GdAUQSyxAPk "Sprint 1 - Avance")
+
+* **Reunión virtual Viernes 07 de Febrero 2020:**
+
+   Se agrupan las dudas que tenemos para hacer consulta con el profesor Mario Linares el día Sábado en la Universidad
+
+* **Reunión virtual Miercoles 05 de Febrero 2020:**
 
    Se dieron ideas sobre la arquitectura de solución y se planeo buscar el profesor para conseguir feedback sobre esta.
 
