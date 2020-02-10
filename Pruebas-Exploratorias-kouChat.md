@@ -8,4 +8,5 @@ Kouchat es un chat Serverless es decir no necesita un servidor central para que 
 Cuando nos conectamos vemos la siguiente imagen.
 
 Podemos elegir entre las configuraciones del usuario el apodo, el tipo de letra ,color de la letra entre otros
+![Settings](https://github.com/jssosa10/miso4208/blob/master/src/common/images/Screenshot_2020-02-09-20-12-23-641_net.usikkert.kouchat.android.png)
 
