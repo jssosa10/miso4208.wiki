@@ -12,3 +12,4 @@ Podemos elegir entre las configuraciones del usuario el apodo, el tipo de letra 
 Cuando un usuario nos envia un nuevo mensaje nos llega la notificación al correo
 
 ![Noti](https://github.com/jssosa10/miso4208/blob/master/src/common/images/Screenshot_2020-02-09-20-20-17-066_net.usikkert.kouchat.android.png)
+![Noti2](https://github.com/jssosa10/miso4208/blob/master/src/common/images/Screenshot_2020-02-09-20-20-09-774_net.usikkert.kouchat.android.png)
