@@ -9,4 +9,6 @@ Cuando nos conectamos vemos la siguiente imagen.
 
 Podemos elegir entre las configuraciones del usuario el apodo, el tipo de letra ,color de la letra entre otros
 ![Settings](https://github.com/jssosa10/miso4208/blob/master/src/common/images/Screenshot_2020-02-09-20-12-23-641_net.usikkert.kouchat.android.png)
+Cuando un usuario nos envia un nuevo mensaje nos llega la notificación al correo
 
+![Noti](https://github.com/jssosa10/miso4208/blob/master/src/common/images/Screenshot_2020-02-09-20-20-17-066_net.usikkert.kouchat.android.png)
