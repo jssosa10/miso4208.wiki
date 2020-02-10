@@ -25,7 +25,7 @@ Es así que se debe posibilitar realizar unas pruebas End2End donde se pueda aut
 
 # Funcionalidades
 
-Las funcionalidades encontradas de los posibles flujos probar fueron encontradas en la [[Pruebas Exploratorias MyExpenses]
+Las funcionalidades encontradas de los posibles flujos probar fueron encontradas en la [[Pruebas Exploratorias MyExpenses]]
 
 # Tipos y niveles de pruebas
 
