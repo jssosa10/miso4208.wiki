@@ -54,43 +54,40 @@ Se instalo ghots localmente en Windows 10 y Linux, para este sistema se tuvo en 
 
 ![](https://github.com/jssosa10/miso4208/blob/master/src/common/images/pruebas_ghost/p4.png)
 
-* Solicita invitar a mas personas para colaborar con la gestión del blog
+* Ingreso a la administración, muestra el sitio a gestionar.
 
 ![](https://github.com/jssosa10/miso4208/blob/master/src/common/images/pruebas_ghost/p5.png)
 
-* Ingreso a la administración, muestra el sitio modificado
+* Se observa listado de post, con opción de crear post o de modificar estado de publicaciones
 
 ![](https://github.com/jssosa10/miso4208/blob/master/src/common/images/pruebas_ghost/p6.png)
 
-* Se observa listado de post, con opción de crear post o de modificar estado de publicaciones
+* Se crea un nuevo post y se publica con fecha por defecto.
 
 ![](https://github.com/jssosa10/miso4208/blob/master/src/common/images/pruebas_ghost/p7.png)
 
-* Se crea un nuevo post y se publica con fecha por defecto.
-
-![](https://github.com/jssosa10/miso4208/blob/master/src/common/images/pruebas_ghost/p8.png)
-
 * Se observa listado de paginas, con opción de crear mas paginas o de modificar estado al igual que los post.
 
-![](https://github.com/jssosa10/miso4208/blob/master/src/common/images/pruebas_ghost/p9_1.png)
+![](https://github.com/jssosa10/miso4208/blob/master/src/common/images/pruebas_ghost/p8_1.png)
 
 * Se crea una nueva pagina y se publica con fecha por defecto.
 
-![](https://github.com/jssosa10/miso4208/blob/master/src/common/images/pruebas_ghost/p9.png)
+![](https://github.com/jssosa10/miso4208/blob/master/src/common/images/pruebas_ghost/p8.png)
 
 * Se puede ir visualizando los cambios en la opcion view site
 
-![](https://github.com/jssosa10/miso4208/blob/master/src/common/images/pruebas_ghost/p9_2.png)
+![](https://github.com/jssosa10/miso4208/blob/master/src/common/images/pruebas_ghost/p8_2.png)
 
 * Se visualiza el listado de tags existentes asociados a las diferentes publicaciones ya sean post o páginas.
 
-![](https://github.com/jssosa10/miso4208/blob/master/src/common/images/pruebas_ghost/p9_3.png)
+![](https://github.com/jssosa10/miso4208/blob/master/src/common/images/pruebas_ghost/p8_3.png)
 
 *  Se Crea un tag para facilitar búsquedas en las publicaciones, se puede eliminar o asociar a las publicaciones.
 
-![](https://github.com/jssosa10/miso4208/blob/master/src/common/images/pruebas_ghost/10.png)
+![](https://github.com/jssosa10/miso4208/blob/master/src/common/images/pruebas_ghost/9.png)
 
-![](https://github.com/jssosa10/miso4208/blob/master/src/common/images/pruebas_ghost/10_1.png)
+![](https://github.com/jssosa10/miso4208/blob/master/src/common/images/pruebas_ghost/9_1.png)
+
 
 ### Exploración en video
 
