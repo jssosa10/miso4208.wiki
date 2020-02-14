@@ -35,4 +35,10 @@ Las pruebas serán a nivel funcional y a nivel no funcional se ha previsto revis
 
 
 # Tipos y niveles de pruebas
-Las pruebas serán tipo End2End para probar todo el sistema de principio a fin y como pruebas de aceptación. Adicional pruebas manuales en los casos requeridos.
+Para el nivel de sistema/aceptación se realizaran pruebas End2End y pruebas manuales.
+
+|         | Aceptación | Sistema | Integración | Unitaria |
+|---------|:----------:|:-------:|:-----------:|:--------:|
+| Smoke   |            |   ✔️   |             |          |
+| End2End |     ✔️     |    ✔️  |             |          |
+|         |            |         |             |          |
