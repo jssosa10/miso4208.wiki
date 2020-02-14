@@ -26,13 +26,49 @@ Las pruebas serán a nivel funcional y a nivel no funcional se ha previsto revis
  Crear un sistema con la capacidad de probar todos los flujos de ejecución de la aplicación ghost de comienzo a fin, validando los requisitos funcionales y a nivel no funcional tiempos de ejecución.
 
 # Funcionalidades
- * Editar paginas
- * Seleccionar plantilla
- * Personalizar Pagina
- * Agregar contenido
- * Publicar pagina
- * Conexión a base de datos
 
+## Al iniciar el Admin de Ghost
+ * Crear cuenta
+ * Invitar usuarios
+ * Ver sitio
+
+## Modulo de Gestión
+ * Lista de post(core)
+ * Editar post (core)
+ * Publicar o despublicar post (core)
+ * Eliminar post (core)
+ * Configuración de post(cargar imagen,asociar tag,fecha de publicación,metadata,redes sociales) (core)
+ * Lista de paginas (core)
+ * Editar pagina (core)
+ * Publicar o despublicar pagina (core)
+ * Eliminar pagina (core)
+ * Configuración de pagina(cargar imagen,asociar tag,fecha de publicación,metadata,redes sociales) (core)
+ * Lista de tags 
+ * Editar tag 
+ * Guardar tag 
+ * Eliminar Tag 
+ * Lista de usuarios 
+ * Invitar autor 
+ * Reenviar invitación autor 
+ * Revocar autor 
+
+## Modulo configuración
+ * Modificar titulo (core)
+ * Modificar zona horaria
+ * Modificar lenguaje 
+ * Modificar icono (core)
+ * Modificar logo (core)
+ * Modificar fondo (core)
+ * Gestión de Redes Sociales
+ * Editar Navegación (core)
+ * Cargar Tema (core)
+ * Edición de código (core)
+ * Configurar Integraciones(Ejemplo notificación de post canal slack)
+ * Modulo de labs
+
+## Perfil
+ * Modificar datos perfil
+ * Realizar tweet a ghost
 
 # Tipos y niveles de pruebas
 Para el nivel de sistema/aceptación se realizaran pruebas End2End y pruebas manuales.
