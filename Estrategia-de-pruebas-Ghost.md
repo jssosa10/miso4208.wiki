@@ -27,12 +27,12 @@ Las pruebas serán a nivel funcional y a nivel no funcional se ha previsto revis
 
 # Funcionalidades
 
-## Al iniciar el Admin de Ghost
+## 1.  Al iniciar el Admin de Ghost
  * Crear cuenta
  * Invitar usuarios
  * Ver sitio
 
-## Modulo de Gestión
+## 2.  Modulo de Gestión
  * Lista de post(core)
  * Editar post (core)
  * Publicar o despublicar post (core)
@@ -52,7 +52,7 @@ Las pruebas serán a nivel funcional y a nivel no funcional se ha previsto revis
  * Reenviar invitación autor 
  * Revocar autor 
 
-## Modulo configuración
+## 3.  Modulo configuración
  * Modificar titulo (core)
  * Modificar zona horaria
  * Modificar lenguaje 
@@ -66,7 +66,7 @@ Las pruebas serán a nivel funcional y a nivel no funcional se ha previsto revis
  * Configurar Integraciones(Ejemplo notificación de post canal slack)
  * Modulo de labs
 
-## Perfil
+##  4.  Perfil
  * Modificar datos perfil
  * Realizar tweet a ghost
 
