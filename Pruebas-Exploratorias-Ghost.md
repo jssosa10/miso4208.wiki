@@ -36,9 +36,63 @@ Se instalo ghots localmente en Windows 10 y Linux, para este sistema se tuvo en 
 
 # Pruebas Exploratorias
 
+###A continuación se muestra los pantallazos que evidencian una pruebas exploratorias para verificar el funcionamiento de la aplicación:
 
+* Página de inicio por defecto de ghost que puede ser modificada en el admin de ghost para ajustar según nuestras necesidades http://localhost:2368/
 
-## Exploración
+![](https://github.com/jssosa10/miso4208/tree/master/src/common/images/pruebas_ghost/p1.png)
+
+* Accediendo al módulo de administración http://localhost:2368/ghost
+
+![](https://github.com/jssosa10/miso4208/tree/master/src/common/images/pruebas_ghost/p2.png)
+
+* la aplicación solicita crear cuenta para acceder a Admin de ghost
+
+![](https://github.com/jssosa10/miso4208/tree/master/src/common/images/pruebas_ghost/p3.png)
+
+* Solicita invitar a mas personas para colaborar con la gestión del blog
+
+![](https://github.com/jssosa10/miso4208/tree/master/src/common/images/pruebas_ghost/p4.png)
+
+* Solicita invitar a mas personas para colaborar con la gestión del blog
+
+![](https://github.com/jssosa10/miso4208/tree/master/src/common/images/pruebas_ghost/p5.png)
+
+* Ingreso a la administración, muestra el sitio modificado
+
+![](https://github.com/jssosa10/miso4208/tree/master/src/common/images/pruebas_ghost/p6.png)
+
+* Se observa listado de post, con opción de crear post o de modificar estado de publicaciones
+
+![](https://github.com/jssosa10/miso4208/tree/master/src/common/images/pruebas_ghost/p7.png)
+
+* Se crea un nuevo post y se publica con fecha por defecto.
+
+![](https://github.com/jssosa10/miso4208/tree/master/src/common/images/pruebas_ghost/p8.png)
+
+* Se observa listado de paginas, con opción de crear mas paginas o de modificar estado al igual que los post.
+
+![](https://github.com/jssosa10/miso4208/tree/master/src/common/images/pruebas_ghost/p9_1.png)
+
+* Se crea una nueva pagina y se publica con fecha por defecto.
+
+![](https://github.com/jssosa10/miso4208/tree/master/src/common/images/pruebas_ghost/p9.png)
+
+* Se puede ir visualizando los cambios en la opcion view site
+
+![](https://github.com/jssosa10/miso4208/tree/master/src/common/images/pruebas_ghost/p9_2.png)
+
+* Se visualiza el listado de tags existentes asociados a las diferentes publicaciones ya sean post o páginas.
+
+![](https://github.com/jssosa10/miso4208/tree/master/src/common/images/pruebas_ghost/p9_3.png)
+
+*  Se Crea un tag para facilitar búsquedas en las publicaciones, se puede eliminar o asociar a las publicaciones.
+
+![](https://github.com/jssosa10/miso4208/tree/master/src/common/images/pruebas_ghost/10.png)
+
+![](https://github.com/jssosa10/miso4208/tree/master/src/common/images/pruebas_ghost/10_1.png)
+
+### Exploración en video
 
 ![](https://github.com/jssosa10/miso4208/blob/master/src/common/setup_app/ghost/exp_ghost_linux.gif)
 
