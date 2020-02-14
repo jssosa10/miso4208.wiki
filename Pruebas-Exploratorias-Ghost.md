@@ -84,9 +84,9 @@ Se instalo ghots localmente en Windows 10 y Linux, para este sistema se tuvo en 
 
 *  Se Crea un tag para facilitar búsquedas en las publicaciones, se puede eliminar o asociar a las publicaciones.
 
-![](https://github.com/jssosa10/miso4208/blob/master/src/common/images/pruebas_ghost/9.png)
+![](https://github.com/jssosa10/miso4208/blob/master/src/common/images/pruebas_ghost/p9.png)
 
-![](https://github.com/jssosa10/miso4208/blob/master/src/common/images/pruebas_ghost/9_1.png)
+![](https://github.com/jssosa10/miso4208/blob/master/src/common/images/pruebas_ghost/p9_1.png)
 
 
 ### Exploración en video
