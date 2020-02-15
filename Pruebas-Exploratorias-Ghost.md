@@ -6,6 +6,10 @@ Es un gestor de contenido profesional de código abierto y de publicación en l�
 
 Esta desarrollado en JavaScript con NodeJS no necesita una gran infraestructura para atender a un número de usuarios elevados. Puede alojarse en un servidor cloud para sacarle el mayor rendimiento a Ghost, aprovechando de la escalabilidad y asignación de recursos. 
 
+Se puede apreciar en la siguiente imagen la distribución de código con lineas de código y lenguajes usados por la aplicación:
+
+![](https://github.com/jssosa10/miso4208/blob/master/src/common/images/LinesOfCode/ghost.png)
+
 # Setup y ambiente
 
 Para la instalación se utilizo la guía https://ghost.org/docs/install/local/
