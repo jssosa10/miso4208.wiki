@@ -40,7 +40,7 @@ Se instalo ghots localmente en Windows 10 y Linux, para este sistema se tuvo en 
 
 # Pruebas Exploratorias
 
-###A continuación se muestra los pantallazos que evidencian una pruebas exploratorias para verificar el funcionamiento de la aplicación:
+### A continuación se muestra los pantallazos que evidencian una pruebas exploratorias para verificar el funcionamiento de la aplicación:
 
 * Página de inicio por defecto de ghost que puede ser modificada en el admin de ghost para ajustar según nuestras necesidades http://localhost:2368/
 
