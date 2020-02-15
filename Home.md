@@ -20,7 +20,7 @@ El proyecto esta estimado a ejecutarse en 5 Sprints (cada Sprint se conforma de 
 ## Sprint 1 (_En curso_)
 
 ### MicroSprint 3
-+ [[Reporte de Sprint]]
++ [[Reporte de Sprint 1]]
 
 ### MicroSprint 2
 + [[Arquitectura]]
