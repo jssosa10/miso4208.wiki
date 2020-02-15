@@ -23,7 +23,7 @@
 
    + El equipo se encuentra comprometido con el proyecto. 
    + Hay entedimiento funcional y tecnico entre los integrantes.
-   + El equipo busca condtante feedback sobre el trabajo realizado.
+   + El equipo busca constante feedback sobre el trabajo realizado.
    + El equipo cumple con los acuerdos pactados.
 
 
