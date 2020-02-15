@@ -26,14 +26,12 @@ Es así que se debe posibilitar realizar unas pruebas End2End donde se pueda aut
 
 # Funcionalidades
 
-+ Agrupa las transacciones por día, semana, mes y año.
-+ Manejador de todas sus cuentas (manejo sofisticado de los tipos de cambio por cuenta y por transacción)
-+ Defina cuánto piensa gastar en presupuestos anuales, mensuales o semanales.
-+ Divide una transacción en varias categorías
-+ Visualice la distribución por categoría.
-+ Comprenda cómo evoluciona su situación financiera con el tiempo
-+ Imprima en PDF e intercambie a través de QIF y CSV.
-+ Sincronice datos de cuenta encriptados en múltiples dispositivos a través de servicios en la nube privados o públicos.
++ Agrupar las transacciones por día, semana, mes y año.
++ Definir presupuestos anuales, mensuales o semanales.
++ Dividir una transacción en varias categorías.
++ Navegar por categoría.
++ Trazabilidad a la situación financiera con el tiempo
++ Guarda en PDF QIF y CSV.
 
 # Tipos y niveles de pruebas
 
