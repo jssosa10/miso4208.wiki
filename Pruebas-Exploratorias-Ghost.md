@@ -88,6 +88,10 @@ Se instalo ghots localmente en Windows 10 y Linux, para este sistema se tuvo en 
 
 ![](https://github.com/jssosa10/miso4208/blob/master/src/common/images/pruebas_ghost/p9_1.png)
 
+*  en este modulo se agregan usuarios , se dan o se revocan permisos y se invitan mas personas a colaborar.
+
+![](https://github.com/jssosa10/miso4208/blob/master/src/common/images/pruebas_ghost/p10.png)
+![](https://github.com/jssosa10/miso4208/blob/master/src/common/images/pruebas_ghost/p11.png)
 
 ### Exploración en video
 
