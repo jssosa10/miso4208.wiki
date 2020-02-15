@@ -93,6 +93,35 @@ Se instalo ghots localmente en Windows 10 y Linux, para este sistema se tuvo en 
 ![](https://github.com/jssosa10/miso4208/blob/master/src/common/images/pruebas_ghost/p10.png)
 ![](https://github.com/jssosa10/miso4208/blob/master/src/common/images/pruebas_ghost/p11.png)
 
+* Modulo de Configuraciones generales aquí se puede modificar titulo, zona horaria,lenguaje, iconos, logo y fondo.
+
+![](https://github.com/jssosa10/miso4208/blob/master/src/common/images/pruebas_ghost/p12.png)
+
+* En configuración de diseño se puede modificar rutas de navegación y cargar temas para el diseño del blog
+
+![](https://github.com/jssosa10/miso4208/blob/master/src/common/images/pruebas_ghost/p13.png)
+![](https://github.com/jssosa10/miso4208/blob/master/src/common/images/pruebas_ghost/p14.png)
+
+* Inserción de código para parte superior e inferior de las paginas, se modifico pero no se vio reflejado en las paginas.
+
+![](https://github.com/jssosa10/miso4208/blob/master/src/common/images/pruebas_ghost/p15.png)
+
+* Modulo de integraciones, se probo integración con slack pero genero error de conexión.
+
+![](https://github.com/jssosa10/miso4208/blob/master/src/common/images/pruebas_ghost/p16.png)
+![](https://github.com/jssosa10/miso4208/blob/master/src/common/images/pruebas_ghost/p17.png)
+![](https://github.com/jssosa10/miso4208/blob/master/src/common/images/pruebas_ghost/p18.png)
+
+* Modulo de labs, permite cambiar fondo de administración, realizar import o export de algun post.
+
+![](https://github.com/jssosa10/miso4208/blob/master/src/common/images/pruebas_ghost/p19.png)
+
+* Opciones de Perfil, modificar datos de perfil, enviar un tweet a ghost para ayuda, cambiar cover.
+
+![](https://github.com/jssosa10/miso4208/blob/master/src/common/images/pruebas_ghost/p20.png)
+![](https://github.com/jssosa10/miso4208/blob/master/src/common/images/pruebas_ghost/p21.png)
+
+
 ### Exploración en video
 
 ![](https://github.com/jssosa10/miso4208/blob/master/src/common/setup_app/ghost/exp_ghost_linux.gif)
