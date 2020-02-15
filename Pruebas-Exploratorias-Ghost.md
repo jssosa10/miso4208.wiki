@@ -128,6 +128,8 @@ Se instalo ghots localmente en Windows 10 y Linux, para este sistema se tuvo en 
 
 ## Audit
 
+Se realizaron pruebas Lighthouse para validar la calidad del desempeño de la página web, para validar desempeño, accesibilidad, buenas prácticas de diseño, esto como pruebas no funcionales.
+
 [Audit report Google Lighthouse](https://github.com/jssosa10/miso4208/blob/master/src/common/setup_app/ghost/AuditGhost.pdf)
 
 
