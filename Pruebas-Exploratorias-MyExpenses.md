@@ -5,6 +5,10 @@
 Aplicación nativa en Android que soporta el seguimiento de ingresos y egresos monetarios del usuario
 Cuenta con una versión disponible en el Google Play Store para su uso inmediato (Android 4+)
 
+Se puede apreciar en la siguiente imagen la distribución de código con lineas de código y lenguajes usados por la aplicación:
+
+![](https://github.com/jssosa10/miso4208/blob/master/src/common/images/LinesOfCode/myExpenses.png)
+
 ## Características:
 
 * Permite realizar cálculos en la misma aplicación por lo que no es requerida una app de calculadora externa
