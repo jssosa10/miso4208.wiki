@@ -15,7 +15,7 @@ Esta funcionalidad es serverless el componente controller no necesita de un serv
 
 Se estima que esta aplicación puede tomar 30 horas / hombre de esfuerzo para validar su funcionalidad a través de pruebas manuales End2End dado los posibles flujos encontrados en la exploración inicial
 
-infraestructura disponible (AWS, Servidores locales) 
+**infraestructura disponible** (AWS, Servidores locales) 
 
 **Herramientas a usar**
 
