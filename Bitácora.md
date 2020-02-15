@@ -4,6 +4,23 @@ La bitácora mostrará las acciones de la mas reciente (de primeras) a la mas an
 
 ## Sprint 1 (_En curso_)
 
+### MicroSprint 3
+
+* **Reunión virtual Miércoles 12 de Febrero:**
+
+   Se revisa entre los integrantes que los ajustes cumplan con los compromisos acordados el miércoles y alineados a la retroalimentación.
+
+   Se realiza entre todos el reporte del Sprint 1.
+
+* **Reunión virtual Miércoles 12 de Febrero:**
+
+   Se revisa toda la retroalimentación dada por el monitor de curso sobre la WIKI y los dos MicroSprints trascurridos.
+
+   Se divide el trabajo entre todos los integrantes para hacer los ajustes / correcciones necesarios.
+
+   Se plantea hacer reunión el viernes 14 de Febrero para hacer el cierre del Sprint y registrar el reporte de este.
+
+***
 ### MicroSprint 2
 
 * **Consolidar evidencias MicroSprint 02 Sprint 01 Domingo 09 de Febrero 2020:**
