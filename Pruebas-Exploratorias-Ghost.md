@@ -40,7 +40,7 @@ Se instalo ghots localmente en Windows 10 y Linux, para este sistema se tuvo en 
 
 # Pruebas Exploratorias
 
-### A continuación se muestra los pantallazos que evidencian una pruebas exploratorias para verificar el funcionamiento de la aplicación:
+### A continuación se muestra los pantallazos que evidencian pruebas exploratorias para verificar el funcionamiento de la aplicación:
 
 * Página de inicio por defecto de ghost que puede ser modificada en el admin de ghost para ajustar según nuestras necesidades http://localhost:2368/
 
@@ -133,6 +133,8 @@ Se instalo ghots localmente en Windows 10 y Linux, para este sistema se tuvo en 
 ## Audit
 
 Se realizaron pruebas Lighthouse para validar la calidad del desempeño de la página web, para validar desempeño, accesibilidad, buenas prácticas de diseño, esto como pruebas no funcionales.
+
+A nivel de performance obtuvo puntaje en 100 demostrando tiempos óptimos de respuesta para el usuario como delay, interacción y cargue de contenido entre otras. A nivel de accesibilidad y mejores practicas obtuvo 93. A nivel de SEO esta en 100 lo que nos indica que esta optimizada para la clasificación de resultados del motor de búsqueda. y a nivel de PWA se observa que no cumple con ninguna validación.
 
 [Audit report Google Lighthouse](https://github.com/jssosa10/miso4208/blob/master/src/common/setup_app/ghost/AuditGhost.pdf)
 
