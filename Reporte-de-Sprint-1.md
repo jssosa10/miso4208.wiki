@@ -5,7 +5,10 @@
 ## Incremento:
 
    Para este Sprint identificamos como incremento tangible del proyecto:
-
+   + Seleccionamos tres aplicaciones distintas quje funcionaran como baseline del proyecto. 
+     + Ghost(Web)
+     + KouChat(Android)
+     + MyExpenses(Android)
    + Pruebas exploratorias de las tres aplicaciones a probar con nuestra herramienta.
       + [[Pruebas exploratorias Ghost]]
       + [[Pruebas exploratorias KouChat]]
