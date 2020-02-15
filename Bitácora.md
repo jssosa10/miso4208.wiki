@@ -6,7 +6,7 @@ La bitácora mostrará las acciones de la mas reciente (de primeras) a la mas an
 
 ### MicroSprint 3
 
-* **Reunión virtual Miércoles 12 de Febrero:**
+* **Reunión virtual Viernes 14 de Febrero:**
 
    Se revisa entre los integrantes que los ajustes cumplan con los compromisos acordados el miércoles y alineados a la retroalimentación.
 
