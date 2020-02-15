@@ -13,4 +13,8 @@ Bajamos la aplicación de la playstore de Android
 ![playstore](https://github.com/jssosa10/miso4208/blob/master/src/common/images/CapturaPlaystore.PNG)
 
 En el home principal de la aplicacion podemos observar las notificaciones y los usuarios conectados
+
 ![Aplicacion chat principal](https://github.com/jssosa10/miso4208/blob/master/src/common/images/Captura1Kouchat.PNG)
+
+En la parte superior se encuentra un boton que nos muestra el menu de opciones de la aplicacion .
+![Menu](https://github.com/jssosa10/miso4208/blob/master/src/common/images/Captura4Kouchat.PNG)
