@@ -11,10 +11,18 @@ Luego otro componente encargado de escuchar los mensajes los traslada a el contr
 Esta funcionalidad es serverless el componente controller no necesita de un servidor para el envio de mensajes si no q los hace directamente a los usuarios por medio de interfaces de red.
 
 # Contexto de ejecución del proceso de pruebas
+Presupuesto
+Se estima que esta aplicación puede tomar 30 horas / hombre de esfuerzo para validar su funcionalidad a través de pruebas manuales End2End dado los posibles flujos encontrados en la exploración inicial
 
-* presupuesto de pruebas (4 horas persona y las horas máquina que se necesiten)
-* infraestructura disponible (AWS, Servidores locales) 
-* herramientas a usar en discusión posibilidades(Appium ,testsigma)
+infraestructura disponible (AWS, Servidores locales) 
+
+herramientas a usar
+
+en discusión posibilidades(Appium ,testsigma)
+
+Funcional o no funcional?
+
+La pruebas inicialmente serán funcionales al ser exploratorias y End2End.
 
 
 # Objetivo de proceso de pruebas
