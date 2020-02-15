@@ -7,6 +7,10 @@ Kouchat es un chat Serverless es decir no necesita un servidor central para que 
 En la Siguiente imagen se aprecia la distribución de los lenguajes y las lineas de código en la mayoría con Java
 ![codigo kouchat](https://github.com/jssosa10/miso4208/blob/master/src/common/images/LinesOfCode/kouchat.png)
 
+#  Pruebas Exploratorias
+
+Bajamos la aplicación de la playstore de Android 
+![playstore](https://github.com/jssosa10/miso4208/blob/master/src/common/images/CapturaPlaystore.PNG)
 ![Aplicacion chat principal](https://github.com/jssosa10/miso4208/blob/master/src/common/images/Kouchat2.png)
 Cuando nos conectamos vemos la siguiente imagen.
 
