@@ -32,11 +32,11 @@ El objetivo para esta app se divide entre requisitos funcionales y no funcionale
 
 # Funcionalidades
 
-* Chat grupal con todos los usuarios conectados.
-* Chat privado con cualquier usuario.
+** Chat grupal con todos los usuarios conectados.
+** Chat privado con cualquier usuario.
 * Elige tu propio apodo.
 * Establece el tema del chat grupal.
-* Bandeja del sistema / soporte de área de notificación.
+** Bandeja del sistema / soporte de área de notificación.
 * Vea quién está escribiendo actualmente.
 * Enviar y recibir archivos.
 * Utiliza el modo de ausencia cuando no quieras que te molesten.
