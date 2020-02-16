@@ -2,9 +2,24 @@
 
 La bitácora mostrará las acciones de la mas reciente (de primeras) a la mas antigua (de últimas)
 
-## Sprint 1 (_En curso_)
+## Sprint 2 (_En curso_)
+
+### MicroSprint 1
+
+
+
+***
+***
+
+## Sprint 1 (Finalizado)
 
 ### MicroSprint 3
+
+* **Presentación al docente del Sprint 1 Sábado 15 de Febrero 2020:**
+
+   Se realiza presentación formal al docente de manera presencial y se hace el vídeo final del incremento del Sprint:
+
+   [![Sprint 1 - Video final](https://img.youtube.com/vi/m301go9ICl8/0.jpg)](https://youtu.be/m301go9ICl8 "Sprint 1 - Video final")
 
 * **Reunión virtual Viernes 14 de Febrero:**
 
