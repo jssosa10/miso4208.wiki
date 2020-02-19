@@ -7,6 +7,10 @@ La bitácora mostrará las acciones de la mas reciente (de primeras) a la mas an
 ### MicroSprint 1
 
 
+* **Reunión virtual Martes 18 de Febrero:**
+
+   Se decidio investigar que frameworks usar para las pruebas, se decidio usar React.js para el front, Node.js para la aplicación, base de datos relacional MySQL. Falta investigar en que montar los servicios que corren pruebas. Crear carpetas para cada parte del proyecto. Se crean proyectos base para el front y back.
+
 
 ***
 ***
