@@ -9,21 +9,21 @@ Se realizan pruebas exploratorias para conocer la herramienta y el contexto en q
 * Presupuesto
 
 Se utilizaran recursos propios como equipos de computo propias de los integrantes del grupo y herramientas Open Source para la ejecución de pruebas exploratorias y pruebas automatizadas.
+Se utilizaran maquinas virtuales otorgadas por la universidad de los andes para la implementación de la arquitectura.
 
 * Tiempo disponible
 
-Se estima que esta aplicación puede tomar 20 horas/hombre de esfuerzo para validar su funcionalidad a través de pruebas manuales y 20 horas/hombre de pruebas automatizadas End2End.
+Se estima que esta aplicación puede tomar 20 horas/persona de esfuerzo para validar su funcionalidad a través de pruebas manuales y 20 horas/persona de pruebas automatizadas End2End.
 
 * Herramientas a usar
-
-Para despliegue de la aplicación se requiere nodeJS y el paquete npm, para la base de datos, Ghost usa SQLite de manera predeterminada y para la administración del contenido usa el framework Ember. Se utilizara diferentes exploradores Chrome, Internet Explorer y Firefox. La herramienta de pruebas para pruebas tipo End2End  se tendrá en cuenta el framework protractor.
+La herramienta de pruebas para pruebas tipo End2End  se tendrá en cuenta el framework de pruebas Cypress y se utilizara explorador Chrome. Localmente se utilizara como herramientas de entorno de desarrollo visual Studio code y el paquete npm para la ejecucion de las pruebas.
 
 * Funcional o no funcional?
 
 Las pruebas serán a nivel funcional y a nivel no funcional se ha previsto revisar tiempos de ejecución mas óptimos para dicha aplicación y sus usuarios.
 
 # Objetivos
- Crear un sistema con la capacidad de probar todos los flujos de ejecución de la aplicación ghost de comienzo a fin, validando los requisitos funcionales y a nivel no funcional tiempos de ejecución.
+ Crear un sistema con la capacidad de probar los flujos del core de la aplicación ghost mas importantes de comienzo a fin, validando los requisitos funcionales y a nivel no funcional tiempos de ejecución.
 
 # Funcionalidades
 
