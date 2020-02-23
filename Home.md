@@ -20,6 +20,13 @@ El proyecto esta estimado a ejecutarse en 5 Sprints (cada Sprint se conforma de 
 ## Sprint 2 (_En curso_)
 
 ### MicroSprint 1
++ [[Arquitectura del Proyecto]]
++ [[Diseño estrategia de pruebas Ghost]]
++ [[Implementación E2E testing de Ghost]]
++ [[Diseño estrategia de pruebas kouChat]]
++ [[Implementación E2E testing de kouChat]]
++ [[Diseño estrategia de pruebas MyExpenses]] 
++ [[Implementación E2E testing de MyExpenses]]
 
 ## Sprint 1 ([VIDEO](https://youtu.be/m301go9ICl8 "Sprint 1 - Video final"))
 
