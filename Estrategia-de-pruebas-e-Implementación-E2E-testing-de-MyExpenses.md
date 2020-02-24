@@ -16,6 +16,7 @@ Sin embargo, la comunidad ve esto como un camino a dificultar el trabajo con esp
 > Para probar apps de Android, en general, creas estos tipos de pruebas automatizadas de la IU:
 
 > Pruebas de la IU que abarcan una única app: Este tipo de prueba verifica que la app de destino se comporta de la manera esperada cuando un usuario realiza una acción específica o ingresa una entrada específica en sus actividades. Permite comprobar que la app de destino muestra el resultado correcto de la IU en respuesta a las interacciones del usuario en las actividades de la app. Los marcos de trabajo de prueba de la IU, como Espresso, te permiten simular de forma programática las acciones de los usuarios y probar interacciones complejas entre apps.
+
 > Pruebas de la IU que abarcan varias apps: Este tipo de prueba verifica el comportamiento correcto de las interacciones entre diferentes apps de usuario o entre apps de usuario y apps del sistema. Por ejemplo, puedes probar si la app de la cámara comparte las imágenes correctamente con una app de redes sociales de terceros o con la app predeterminada de Fotos de Android. Los marcos de trabajo de prueba de la IU que admiten interacciones entre apps, como UI Automator, permiten crear pruebas para tales situaciones.
 
 # Funcionalidades a probar
