@@ -6,6 +6,13 @@ La bitácora mostrará las acciones de la mas reciente (de primeras) a la mas an
 
 ### MicroSprint 1
 
+* **Consolidar evidencias MicroSprint 01 Sprint 02 Domingo 23 de Febrero 2020**
+
+   Se registran las evidencias de las exploraciones de implementacion de pruebas end 2 end para web (cypress) como para movil (espresso / UIAutomator)
+
+* **Conversación por chat grupal Jueves 20 de Febrero:**
+
+   Se hace distribución de cargas donde tres integrantes trabajaran en los workers (uno web y dos android) y el cuarto integrante estabilizara la app de invocación / orquestación
 
 * **Reunión virtual Martes 18 de Febrero:**
 
