@@ -22,3 +22,6 @@ Es un gestor de contenido profesional de código abierto y de publicación en l�
 + Asociar tag
 
 # Implementación E2E testing
+![](https://github.com/jssosa10/miso4208/blob/master/src/common/images/pantallazos_cypress/Captura1.PNG)
+
+![](https://github.com/jssosa10/miso4208/blob/master/src/common/images/pantallazos_cypress/Captura2.PNG)
