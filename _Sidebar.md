@@ -1,7 +1,7 @@
 ## [HOME](https://github.com/jssosa10/miso4208/wiki)
 ## [BITÁCORA](https://github.com/jssosa10/miso4208/wiki/Bit%C3%A1cora)
 ## Sprint 2 (_En curso_)
-+ [[Arquitectura del Proyecto]]
++ [[Avances del Proyecto]]
 + [[Estrategia de pruebas e Implementación E2E testing de Ghost]]
 + [[Estrategia de pruebas e Implementación E2E testing de kouChat]]
 + [[Estrategia de pruebas e Implementación E2E testing de MyExpenses]] 
