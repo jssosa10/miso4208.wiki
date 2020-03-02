@@ -4,6 +4,23 @@ La bitácora mostrará las acciones de la mas reciente (de primeras) a la mas an
 
 ## Sprint 2 (_En curso_)
 
+### MicroSprint 2
+
+* **Consolidar evidencias MicroSprint 02 Sprint 02 Domingo 01 de Marzo 2020:**
+
+   Se registran las evidencias trabajadas en grupo y se procede a grabar el vídeo de avance:
+
+   [![Sprint 2 - Avance](https://img.youtube.com/vi/_ssEwz7AHtc/0.jpg)](https://youtu.be/_ssEwz7AHtc "Sprint 2 - Avance")
+
+* **Reunion virtual Viernes 28 de Febrero 2020**
+
+   Seguimiento de implementación del software de Gestión y Automatizador de pruebas
+
+* **Reunion virtual Martes 25 de Febrero 2020**
+
+   Seguimiento de implementación de los workers
+
+***
 ### MicroSprint 1
 
 * **Consolidar evidencias MicroSprint 01 Sprint 02 Domingo 23 de Febrero 2020**
