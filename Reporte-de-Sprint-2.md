@@ -1,11 +1,11 @@
-Revisión del Sprint
-Incremento:
+#Revisión del Sprint
+##Incremento:
 Para este Sprint identificamos como incremento tangible del proyecto:
 
 Seleccionamos tres aplicaciones distintas quje funcionaran como baseline del proyecto.
-Ghost(Web)
-KouChat(Android)
-MyExpenses(Android)
++ Ghost(Web)
++ KouChat(Android)
++ MyExpenses(Android)
 
 Pruebas E2E de las tres aplicaciones y avance del proyecto
 + [[Avances del Proyecto]]
@@ -13,7 +13,8 @@ Pruebas E2E de las tres aplicaciones y avance del proyecto
 + [[Estrategia de pruebas e Implementación E2E testing de kouChat]]
 + [[Estrategia de pruebas e Implementación E2E testing de MyExpenses]] 
 
-Retrospectiva del Sprint
+##Retrospectiva del Sprint
+
 ¿Que esta funcionando bien?
 El equipo se encuentra comprometido con el proyecto.
 Hay investigación de los temas.
