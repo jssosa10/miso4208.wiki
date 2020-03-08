@@ -17,12 +17,9 @@ Diseñar una aplicación que permita automatizar procesos de pruebas automática
 
 El proyecto esta estimado a ejecutarse en 5 Sprints (cada Sprint se conforma de 3 MicroSprint). Al cierre de cada MicroSprint se documentará las evidencias de trabajo (artefactos, decisiones, etc). No olvide consultar nuestra [bitácora](https://github.com/jssosa10/miso4208/wiki/Bitácora) para consultar a mayor detalle el trabajo en equipo.
 
-## Sprint 2 (DONE)
+## Sprint 2 ([VIDEO](https://youtu.be/m301go9ICl8 "Sprint 1 - Video final"))
 
-### MicroSprint 3
 + [[Reporte de Sprint 2]]
-
-### MicroSprint 1
 + [[Avances del Proyecto]]
 + [[Estrategia de pruebas e Implementación E2E testing de Ghost]]
 + [[Estrategia de pruebas e Implementación E2E testing de kouChat]]
@@ -30,19 +27,15 @@ El proyecto esta estimado a ejecutarse en 5 Sprints (cada Sprint se conforma de 
 
 ## Sprint 1 ([VIDEO](https://youtu.be/m301go9ICl8 "Sprint 1 - Video final"))
 
-### MicroSprint 3
-+ [[Reporte de Sprint 1]]
 
-### MicroSprint 2
++ [[Reporte de Sprint 1]]
 + [[Arquitectura]]
 + [[Estrategia de pruebas Ghost]]
 + [[Estrategia de pruebas kouChat]]
 + [[Estrategia de pruebas MyExpenses]]
-
-### MicroSprint 1
- + [[Pruebas Exploratorias Ghost]]
- + [[Pruebas Exploratorias kouChat]]
- + [[Pruebas Exploratorias MyExpenses]]
++ [[Pruebas Exploratorias Ghost]]
++ [[Pruebas Exploratorias kouChat]]
++ [[Pruebas Exploratorias MyExpenses]]
 
 # Integrantes
 ![](https://raw.github.com/jssosa10/miso4208/master/src/common/images/angela-bio.jpg)
