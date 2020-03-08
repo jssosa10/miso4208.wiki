@@ -3,8 +3,8 @@
 
 ![](https://img.shields.io/badge/Sprints%20planeados-5-blue)
 
-![](https://img.shields.io/badge/Sprint%20actual-2-green)
-![](https://img.shields.io/badge/MicroSprint-7%20de%203-green)
+![](https://img.shields.io/badge/Sprint%20actual-3-green)
+![](https://img.shields.io/badge/MicroSprint-1%20de%203-green)
 ![](https://img.shields.io/badge/Bitácora-07/03/2020-purple)
 
 
@@ -26,7 +26,6 @@ El proyecto esta estimado a ejecutarse en 5 Sprints (cada Sprint se conforma de 
 + [[Estrategia de pruebas e Implementación E2E testing de MyExpenses]] 
 
 ## Sprint 1 ([VIDEO](https://youtu.be/m301go9ICl8 "Sprint 1 - Video final"))
-
 
 + [[Reporte de Sprint 1]]
 + [[Arquitectura]]
