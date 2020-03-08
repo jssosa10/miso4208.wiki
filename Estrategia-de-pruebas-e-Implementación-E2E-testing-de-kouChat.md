@@ -1,9 +1,4 @@
 ![](https://raw.github.com/jssosa10/miso4208/master/src/common/images/logo-uniandes.png)
 
-# Estrategia de pruebas
+https://github.com/jssosa10/miso4208/blob/master/scripts/E2E/Kouchat/MainChatWindow.java
 
-# Explicación corta de la aplicación
-
-# Funcionalidades a probar
-
-# Implementación E2E testing
