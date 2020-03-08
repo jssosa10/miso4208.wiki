@@ -2,8 +2,23 @@
 
 La bitácora mostrará las acciones de la mas reciente (de primeras) a la mas antigua (de últimas)
 
-## Sprint 2 (_En curso_)
+## Sprint 2 (Finalizado)
 
+### MicroSprint 3
+
+* **Presentación al docente del Sprint 2 Sábado 07 de Febrero 2020:**
+
+   Se realiza presentación formal al docente de manera presencial y se hace el vídeo final del incremento del Sprint:
+
+   [![Sprint 2 - Video final](https://img.youtube.com/vi/xxx/0.jpg)](https://youtu.be/xxx "Sprint 2 - Video final")
+
+   PARCIAL 01 TEÓRICO PRESENTADO
+
+* **Reunión virtual Jueves 05 de Marzo:**
+
+   Se revisa entre los integrantes que los ajustes cumplan con los compromisos acordados previamente y alineados a la entrega a realizar en este sprint.
+
+***
 ### MicroSprint 2
 
 * **Consolidar evidencias MicroSprint 02 Sprint 02 Domingo 01 de Marzo 2020:**
