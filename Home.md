@@ -17,7 +17,7 @@ Diseñar una aplicación que permita automatizar procesos de pruebas automática
 
 El proyecto esta estimado a ejecutarse en 5 Sprints (cada Sprint se conforma de 3 MicroSprint). Al cierre de cada MicroSprint se documentará las evidencias de trabajo (artefactos, decisiones, etc). No olvide consultar nuestra [bitácora](https://github.com/jssosa10/miso4208/wiki/Bitácora) para consultar a mayor detalle el trabajo en equipo.
 
-## Sprint 2 ([VIDEO](https://youtu.be/m301go9ICl8 "Sprint 1 - Video final"))
+## Sprint 2 ([VIDEO](https://youtu.be/54yAG97Qf5w "Sprint 2 - Video final"))
 
 + [[Reporte de Sprint 2]]
 + [[Avances del Proyecto]]
