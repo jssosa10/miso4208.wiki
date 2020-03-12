@@ -1,6 +1,6 @@
 ## [HOME](https://github.com/jssosa10/miso4208/wiki)
 ## [BITÁCORA](https://github.com/jssosa10/miso4208/wiki/Bit%C3%A1cora)
-## Sprint 2 ([VIDEO](https://youtu.be/m301go9ICl8 "Sprint 1 - Video final"))
+## Sprint 2 ([VIDEO](https://youtu.be/54yAG97Qf5w "Sprint 2 - Video final"))
 + [[Reporte de Sprint 2]]
 + [[Avances del Proyecto]]
 + [[Estrategia de pruebas e Implementación E2E testing de Ghost]]
