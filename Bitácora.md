@@ -2,6 +2,12 @@
 
 La bitácora mostrará las acciones de la mas reciente (de primeras) a la mas antigua (de últimas)
 
+## Sprint 3 (En curso)
+
+Reunión virtual Jueves 22 de Marzo:
+
+Se revisa entre los integrantes detalles para el Sprint para aplicar regresion VRT y BDT a las aplicaciones.
+
 ## Sprint 2 (Finalizado)
 
 ### MicroSprint 3
