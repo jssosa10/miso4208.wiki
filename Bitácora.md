@@ -18,18 +18,20 @@ Se hace reunión para validar el ensamble de la funcionalidad de VRT entregada e
 
 ### MicroSprint 1
 
-* **Consolidar evidencias MicroSprint 01 Sprint 03 Domingo 23 de Marzo 2020**
+* **Consolidar evidencias MicroSprint 01 Sprint 03 Domingo 22 de Marzo 2020**
 
 Se revisa entre los integrantes requerimientos para el Sprint 3 (VRT y BDT a las aplicaciones).
 
    SE DECLARA EMERGENCIA PANDEMIA COVID-19 (CUARENTENA NACIONAL)
  
-   UNIVERSIDAD FORMALIZA CONTINUAR CLASES DE MANERA NO PRESENCIAL
+   SIMULACRO DISTRITAL COVID-19
 
 ***
+
+   UNIVERSIDAD FORMALIZA CLASES DE MANERA VIRTUAL Y REMOTA DESDE 16 DE MARZO
+
    PARCIAL 01 PRACTICO PRESENTADO
 
-   SIMULACRO DISTRITAL COVID-19
 ***
 
 ## Sprint 2 (Finalizado)
