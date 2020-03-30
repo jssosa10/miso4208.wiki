@@ -22,7 +22,7 @@ Se hace reunión para validar el ensamble de la funcionalidad de VRT entregada e
 
 Se revisa entre los integrantes requerimientos para el Sprint 3 (VRT y BDT a las aplicaciones).
 
-   SE DECLARA EMERGENCIA PANDEMIA COVID-19
+   SE DECLARA EMERGENCIA PANDEMIA COVID-19 (CUARENTENA NACIONAL)
  
    UNIVERSIDAD FORMALIZA CONTINUAR CLASES DE MANERA NO PRESENCIAL
 
