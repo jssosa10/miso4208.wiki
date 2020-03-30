@@ -12,7 +12,9 @@ La bitácora mostrará las acciones de la mas reciente (de primeras) a la mas an
 
    [![Sprint 3 - Avance](https://img.youtube.com/vi/Vyxcu0jV5Vs/0.jpg)](https://youtu.be/Vyxcu0jV5Vs "Sprint 3 - Avance")
 
-* **Reunión virtual Jueves 29 de Marzo 2020:**
+
+
+* **Reunión virtual Jueves 26 de Marzo 2020:**
 
 Se hace reunión para validar el ensamble de la funcionalidad de VRT entregada en un taller anterior
 
