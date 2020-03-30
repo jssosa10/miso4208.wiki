@@ -12,7 +12,7 @@ La bitácora mostrará las acciones de la mas reciente (de primeras) a la mas an
 
    [![Sprint 3 - Avance](https://img.youtube.com/vi/Vyxcu0jV5Vs/0.jpg)](https://youtu.be/Vyxcu0jV5Vs "Sprint 3 - Avance")
 
-* **Reunión virtual Viernes 07 de Febrero 2020:**
+* **Reunión virtual Jueves 29 de Marzo 2020:**
 
 Se hace reunión para validar el ensamble de la funcionalidad de VRT entregada en un taller anterior
 
@@ -20,17 +20,21 @@ Se hace reunión para validar el ensamble de la funcionalidad de VRT entregada e
 
 * **Consolidar evidencias MicroSprint 01 Sprint 03 Domingo 23 de Marzo 2020**
 
-Se revisa entre los integrantes detalles para el Sprint para aplicar regresion VRT y BDT a las aplicaciones.
+Se revisa entre los integrantes requerimientos para el Sprint 3 (VRT y BDT a las aplicaciones).
 
+   SE DECLARA EMERGENCIA PANDEMIA COVID-19 
+   UNIVERSIDAD FORMALIZA CONTINUAR CLASES DE MANERA NO PRESENCIAL
 
 ***
+   PARCIAL 01 PRACTICO PRESENTADO
+   SIMULACRO DISTRITAL COVID-19
 ***
 
 ## Sprint 2 (Finalizado)
 
 ### MicroSprint 3
 
-* **Presentación al docente del Sprint 2 Sábado 07 de Febrero 2020:**
+* **Presentación al docente del Sprint 2 Sábado 07 de Marzo 2020:**
 
    Se realiza presentación formal al docente de manera presencial y se hace el vídeo final del incremento del Sprint:
 
