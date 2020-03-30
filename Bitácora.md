@@ -4,9 +4,27 @@ La bitácora mostrará las acciones de la mas reciente (de primeras) a la mas an
 
 ## Sprint 3 (En curso)
 
-Reunión virtual Jueves 22 de Marzo:
+### MicroSprint 2
+
+* **Consolidar evidencias MicroSprint 02 Sprint 03 Domingo 29 de Marzo 2020**
+
+   Se registran las evidencias trabajadas en grupo y se procede a grabar el vídeo de avance:
+
+   [![Sprint 3 - Avance](https://img.youtube.com/vi/Vyxcu0jV5Vs/0.jpg)](https://youtu.be/Vyxcu0jV5Vs "Sprint 3 - Avance")
+
+* **Reunión virtual Viernes 07 de Febrero 2020:**
+
+Se hace reunión para validar el ensamble de la funcionalidad de VRT entregada en un taller anterior
+
+### MicroSprint 1
+
+* **Consolidar evidencias MicroSprint 01 Sprint 03 Domingo 23 de Marzo 2020**
 
 Se revisa entre los integrantes detalles para el Sprint para aplicar regresion VRT y BDT a las aplicaciones.
+
+
+***
+***
 
 ## Sprint 2 (Finalizado)
 
@@ -55,7 +73,6 @@ Se revisa entre los integrantes detalles para el Sprint para aplicar regresion V
 * **Reunión virtual Martes 18 de Febrero:**
 
    Se decidio investigar que frameworks usar para las pruebas, se decidio usar React.js para el front, Node.js para la aplicación, base de datos relacional MySQL. Falta investigar en que montar los servicios que corren pruebas. Crear carpetas para cada parte del proyecto. Se crean proyectos base para el front y back.
-
 
 ***
 ***
