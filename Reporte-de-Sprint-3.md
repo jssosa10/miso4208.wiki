@@ -14,6 +14,8 @@ Para este Sprint identificamos como incremento tangible del proyecto:
 
    En la presentación de nuestro backend podemos evidenciar los `workers` de BDT / VRT
 
+   [https://github.com/jssosa10/miso4208/blob/master/workers/vrtWorker.js](https://github.com/jssosa10/miso4208/blob/master/workers/vrtWorker.js)
+
 ## Retrospectiva del Sprint
 
 ¿Que esta funcionando bien?
