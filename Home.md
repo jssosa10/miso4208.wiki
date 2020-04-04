@@ -18,6 +18,8 @@ El proyecto esta estimado a ejecutarse en 5 Sprints (cada Sprint se conforma de 
 
 ## Sprint 3 
 
++ [[Estrategia de pruebas e Implementación BDT testing Ghost]]
++ [[Estrategia de pruebas e Implementación VRT testing Ghost]] 
 + [[Estrategia de pruebas e Implementación BDT testing]]
 + [[Estrategia de pruebas e Implementación VRT testing]] 
 
