@@ -4,6 +4,17 @@ La bitácora mostrará las acciones de la mas reciente (de primeras) a la mas an
 
 ## Sprint 3 (En curso)
 
+### MicroSprint 3
+
+* **Presentación al docente del Sprint 3 04 de Abril 2020:**
+
+Presentación al docente de lo realizado en sprint 3
+  
+* **Reunión virtual Jueves 02 de Abril 2020:**
+
+Se revisa los avances de sprint 3
+
+***
 ### MicroSprint 2
 
 * **Consolidar evidencias MicroSprint 02 Sprint 03 Domingo 29 de Marzo 2020**
@@ -11,8 +22,6 @@ La bitácora mostrará las acciones de la mas reciente (de primeras) a la mas an
    Se registran las evidencias trabajadas en grupo y se procede a grabar el vídeo de avance:
 
    [![Sprint 3 - Avance](https://img.youtube.com/vi/Vyxcu0jV5Vs/0.jpg)](https://youtu.be/Vyxcu0jV5Vs "Sprint 3 - Avance")
-
-
 
 * **Reunión virtual Jueves 26 de Marzo 2020:**
 
