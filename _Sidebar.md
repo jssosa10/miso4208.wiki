@@ -1,6 +1,7 @@
 ## [HOME](https://github.com/jssosa10/miso4208/wiki)
 ## [BITÁCORA](https://github.com/jssosa10/miso4208/wiki/Bit%C3%A1cora)
-## Sprint 3 
+## Sprint 3
++ [[Reporte de Sprint 2]]
 + [[Estrategia de pruebas e Implementación BDT testing]]
 + [[Estrategia de pruebas e Implementación VRT testing]] 
 ## Sprint 2 ([VIDEO](https://youtu.be/54yAG97Qf5w "Sprint 2 - Video final"))
