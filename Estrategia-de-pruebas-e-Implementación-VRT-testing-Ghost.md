@@ -1,4 +1,4 @@
-#Implementación VRT Ghost
+# Implementación VRT Ghost
 
 Se realizan 10 pruebas de regresión con resemble para ghost con ayuda de screenchots de las pruebas E2E en cypress, que fueron almacenadas en base de datos.
 
