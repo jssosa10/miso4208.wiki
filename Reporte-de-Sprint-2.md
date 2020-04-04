@@ -1,3 +1,5 @@
+![](https://raw.github.com/jssosa10/miso4208/master/src/common/images/logo-uniandes.png)
+
 # Revisión del Sprint
 ## Incremento:
 Para este Sprint identificamos como incremento tangible del proyecto:
