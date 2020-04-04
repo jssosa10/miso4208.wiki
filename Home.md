@@ -18,10 +18,7 @@ El proyecto esta estimado a ejecutarse en 5 Sprints (cada Sprint se conforma de 
 
 ## Sprint 3 
 
-+ [[Estrategia de pruebas e Implementación BDT testing Ghost]]
-+ [[Estrategia de pruebas e Implementación VRT testing Ghost]] 
-+ [[Estrategia de pruebas e Implementación BDT testing]]
-+ [[Estrategia de pruebas e Implementación VRT testing]] 
++ [[Reporte de Sprint 3]]
 
 ## Sprint 2 ([VIDEO](https://youtu.be/54yAG97Qf5w "Sprint 2 - Video final"))
 
