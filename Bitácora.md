@@ -2,13 +2,15 @@
 
 La bitácora mostrará las acciones de la mas reciente (de primeras) a la mas antigua (de últimas)
 
-## Sprint 3 (En curso)
+## Sprint 3 (Finalizado)
 
 ### MicroSprint 3
 
 * **Presentación al docente del Sprint 3 04 de Abril 2020:**
 
-Presentación al docente de lo realizado en sprint 3
+   Se realiza presentación formal al docente de manera presencial y se hace el vídeo final del incremento del Sprint:
+
+   [![Sprint 3 - Video final](https://img.youtube.com/vi/Qp0I7riUhAI/0.jpg)](https://youtu.be/Qp0I7riUhAI "Sprint 3 - Video final")
   
 * **Reunión virtual Jueves 02 de Abril 2020:**
 
