@@ -2,6 +2,30 @@
 
 La bitácora mostrará las acciones de la mas reciente (de primeras) a la mas antigua (de últimas)
 
+## Sprint 4 (En curso)
+
+### MicroSprint 2
+
+* **Consolidar evidencias MicroSprint 02 Sprint 04 Lunes 27 de Abril 2020**
+
+   Se registran las evidencias trabajadas en grupo y se procede a grabar el vídeo de avance:
+
+   [![Sprint x - Avance](https://img.youtube.com/vi/x/0.jpg)](https://youtu.be/x "Sprint x - Avance")
+
+***
+### MicroSprint 1
+
+* **Consolidar evidencias MicroSprint 01 Sprint 04 Sabado 18 de Abril 2020**
+
+Se revisa entre los integrantes requerimientos para el Sprint 4, ademas de revisarse los avances del front-end
+
+***
+
+   SE EXTIENDE CUARENTENA NACIONAL PANDEMIA COVID-19 HASTA EL !! DE MAYO
+
+***
+***
+
 ## Sprint 3 (Finalizado)
 
 ### MicroSprint 3
@@ -29,6 +53,7 @@ Se revisa los avances de sprint 3
 
 Se hace reunión para validar el ensamble de la funcionalidad de VRT entregada en un taller anterior
 
+***
 ### MicroSprint 1
 
 * **Consolidar evidencias MicroSprint 01 Sprint 03 Domingo 22 de Marzo 2020**
@@ -45,6 +70,7 @@ Se revisa entre los integrantes requerimientos para el Sprint 3 (VRT y BDT a las
 
    PARCIAL 01 PRACTICO PRESENTADO
 
+***
 ***
 
 ## Sprint 2 (Finalizado)
