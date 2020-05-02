@@ -4,9 +4,9 @@
 ## Incremento:
 Para este Sprint identificamos como incremento tangible del proyecto:
 
-* Se define la plantilla para reporte de pruebas del grupo y se da uso
+* Se define la plantilla estándar para [Reporte de issues](https://github.com/jssosa10/miso4208/wiki/Reporte-de-Issues)
 
-   Usamos en este caso la pestaña `Issues` de nuestro GitHub que nos permite registrar los bugs encontrados
+   Se definió utilizar la pestaña `Issues` de nuestro GitHub que nos permite registrar los bugs encontrados.
 
 * Avance significativo en el Frontend
 
@@ -27,7 +27,7 @@ Para este Sprint identificamos como incremento tangible del proyecto:
 
 ¿Que debemos mejorar?
 
-* Viviendo un momento único en nuestras vidas, aumentar nuestros niveles de flexibilidad y creatividad para aumentar la productividad de as entregas
+* Viviendo un momento único en nuestras vidas, aumentar nuestros niveles de flexibilidad y creatividad para aumentar la productividad de las entregas
 
 * Comunicar todos los detalles realizados por cada individuo.
 
