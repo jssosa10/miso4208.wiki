@@ -21,3 +21,7 @@ Para el reporte de issues se genera el siguiente estándar que se manejara dentr
    Es opcional y se utiliza los labels para definir el tipo de error.
 ### 8. RESPONSABLE
    Es opcional y se utiliza el assignees para asignar a quien pueda resolver o revisar el error.
+
+## Ejemplo:
+https://github.com/jssosa10/miso4208/issues/3
+
