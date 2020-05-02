@@ -20,4 +20,4 @@ Para el reporte de issues se genera el siguiente estándar que se manejara dentr
 ### 7. ETIQUETAS
    Es opcional y se utiliza los labels para definir el tipo de error.
 ### 8. RESPONSABLE
-   Es opcional y se utiliza el assignees.
+   Es opcional y se utiliza el assignees para asignar a quien pueda resolver o revisar el error.
