@@ -2,8 +2,7 @@
 
 La bitácora mostrará las acciones de la mas reciente (de primeras) a la mas antigua (de últimas)
 
-
-## Sprint 4 (En curso)
+## Sprint 4 (Finalizado)
 
 ### MicroSprint 3
 
