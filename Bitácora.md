@@ -2,8 +2,22 @@
 
 La bitácora mostrará las acciones de la mas reciente (de primeras) a la mas antigua (de últimas)
 
+
 ## Sprint 4 (En curso)
 
+### MicroSprint 3
+
+* **Presentación al docente del Sprint 4 02 de Mayo 2020:**
+
+   Se realiza presentación formal al docente de manera presencial y se hace el vídeo final del incremento del Sprint:
+
+   [![Sprint 4 - Video final](https://img.youtube.com/vi/VrXDowKdkIA/0.jpg)](https://youtu.be/VrXDowKdkIA "Sprint 4 - Video final")
+  
+* **Reunión virtual Viernes 01 de Mayo 2020:**
+
+Se revisa los avances de sprint 4
+
+***
 ### MicroSprint 2
 
 * **Consolidar evidencias MicroSprint 02 Sprint 04 Lunes 27 de Abril 2020**
