@@ -8,9 +8,12 @@ Para este Sprint identificamos como incremento tangible del proyecto:
 
    Se definió utilizar la pestaña `Issues` de nuestro GitHub que nos permite registrar los bugs encontrados.
 
-* Avance significativo en el Frontend
+* Avance en desarrollo del proyecto
 
-   En la presentación de nuestro Frontend podemos evidenciar una mayor usabilidad a la entrega anterior
+   + Generación de los [workers](https://github.com/jssosa10/miso4208/tree/master/workers) de trabajo.
+   + Presentación del [Frontend](https://github.com/jssosa10/miso4208/tree/master/front-pruebas) avance en generación de 
+     estrategias y versiones para correr los scripts asociados a cada prueba.
+   + Desarrollo del [backend](https://github.com/jssosa10/miso4208/tree/master/back-pruebas)
 
 * Integración pruebas de mutación
 
