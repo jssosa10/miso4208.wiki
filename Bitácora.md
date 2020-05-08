@@ -2,6 +2,25 @@
 
 La bitácora mostrará las acciones de la mas reciente (de primeras) a la mas antigua (de últimas)
 
+## Sprint 5 (En curso)
+
+### MicroSprint 1
+
+* **Reunión virtual Jueves 07 de Mayo 2020:**
+
+Ajustes pendientes a realizar en la entrega del Sprint 4
+
+* **Reunión virtual Miercoles 06 de Mayo 2020:**
+
+Ajustes pendientes a realizar en la entrega del Sprint 4
+
+***
+
+   SE EXTIENDE CUARENTENA NACIONAL PANDEMIA COVID-19 HASTA EL 25 DE MAYO
+
+***
+***
+
 ## Sprint 4 (Finalizado)
 
 ### MicroSprint 3
@@ -34,7 +53,7 @@ Se revisa entre los integrantes requerimientos para el Sprint 4, ademas de revis
 
 ***
 
-   SE EXTIENDE CUARENTENA NACIONAL PANDEMIA COVID-19 HASTA EL !! DE MAYO
+   SE EXTIENDE CUARENTENA NACIONAL PANDEMIA COVID-19 HASTA EL 11 DE MAYO
 
 ***
 ***
