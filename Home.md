@@ -3,9 +3,9 @@
 
 ![](https://img.shields.io/badge/Sprints%20planeados-5-blue)
 
-![](https://img.shields.io/badge/Sprint%20actual-4-green)
-![](https://img.shields.io/badge/MicroSprint-3%20de%203-green)
-![](https://img.shields.io/badge/Bitácora-02/05/2020-purple)
+![](https://img.shields.io/badge/Sprint%20actual-5-green)
+![](https://img.shields.io/badge/MicroSprint-1%20de%203-green)
+![](https://img.shields.io/badge/Bitácora-07/05/2020-purple)
 
 Damos la bienvenida al Wiki  del proyecto grupal para la materia MISO4208 Pruebas Automáticas 2020-1!
 
@@ -16,7 +16,12 @@ Diseñar una aplicación que permita automatizar procesos de pruebas automática
 
 El proyecto esta estimado a ejecutarse en 5 Sprints (cada Sprint se conforma de 3 MicroSprint). Al cierre de cada MicroSprint se documentará las evidencias de trabajo (artefactos, decisiones, etc). No olvide consultar nuestra [bitácora](https://github.com/jssosa10/miso4208/wiki/Bitácora) para consultar a mayor detalle el trabajo en equipo.
 
+## Sprint 5 (En curso) 
+
 ## Sprint 4 ([VIDEO](https://youtu.be/VrXDowKdkIA "Sprint 3 - Video final")) 
+
++ [[Reporte de Sprint 4]]
++ [[Reporte de Issues]]
 
 ## Sprint 3 ([VIDEO](https://youtu.be/Qp0I7riUhAI "Sprint 3 - Video final")) 
 
