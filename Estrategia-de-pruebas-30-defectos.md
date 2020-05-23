@@ -22,7 +22,7 @@ Recordemos entonces que tenemos una aplicación Web y dos aplicaciones Móvil
 
 * Balance manual vs automatizado?
 
-   *  Inicialmente tenemos un balance pactado de 80% - 20% por que la inversión de tiempo seria
+   *  Inicialmente tenemos un balance aproximado pactado de 80% ~ 20% por que la inversión de tiempo seria ~19 horas
 
 # Objetivos
 
@@ -32,7 +32,7 @@ Recordemos entonces que tenemos una aplicación Web y dos aplicaciones Móvil
 
    * Ghost
    * Kouchat
-   * My expenses
+   * MyExpenses
 
 # Tipos y niveles de pruebas
 
