@@ -10,7 +10,9 @@ Recordemos entonces que tenemos una aplicación Web y dos aplicaciones Móvil
 * Presupuesto
 
    * Se tiene la semana 15 y la semana 16 de trabajo por lo que tenemos 2 semanas bajo 4 créditos académicos
-   * 
+   * 4 créditos académicos son 4 horas de clase teórica y 8 horas de trabajo en casa (Un crédito son 2 horas de trabajo en casa por 1 de clase). Esto nos da un presupuesto de 12 horas semanal, 24 horas por las 2 semanas.
+   * Cada AUT tiene un estudiante dueño y responsable por lo que contaríamos con 24 horas por AUT
+   * Cada estudiante dueño y responsable
 
 * Herramientas a usar
 
