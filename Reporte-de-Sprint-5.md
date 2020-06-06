@@ -3,21 +3,26 @@
 # Revisión del Sprint
 ## Incremento:
 Para este Sprint identificamos como incremento tangible del proyecto:
-* Se incrementa el numero de defectos encontrados por aplicación de forma manual y automatica y se documentan en la pestaña de issues un total de 28 defectos encontrados asi: My Expenses 16, Ghost 10, koutchat 2.
+
+* Se incrementa el numero de defectos encontrados por aplicación de forma manual y automática y se documentan en la pestaña de issues un total de 28 defectos encontrados de la siguiente manera: My Expenses 16, Ghost 10, koutchat 2.
 
 * Se agregan reportes en html para pruebas E2E, BDT y VRT donde podemos observar el numero de pruebas exitosas y fallidas desde el front end.
 
-* Se arreglan detalles técnicos de la herramienta
+*Se ajustan Scripts con aserciones y pruebas negativas.
 
-* Avance en desarrollo del proyecto
+*Las pruebas se corren con datos generados para encontrar fallos por lo tanto se generan datos con 1000 caracteres y con caracteres especiales.
+
+* Se arreglan detalles técnicos de la herramienta.
+
+* Avance en desarrollo del proyecto.
 
 ## Retrospectiva del Sprint
 
 ¿Que esta funcionando bien?
 
-Se fijan metas y se cumplen objetivos
+Se fijan metas y se cumplen objetivos.
 
-Hay compromiso por todos los miembros del equipo en terminar la materia aunque esten en una época donde les demandan mucho tiempo
+Hay compromiso por todos los miembros del equipo en terminar la materia aunque esten en una época donde les demandan mucho tiempo.
 
 ¿Que debemos mejorar?
  
@@ -27,4 +32,4 @@ Acciones de mejora:
 
 Determinar puntos débiles de la herramienta 
 
-Realizar reunion final para terminar el curso
+Realizar reunión final para terminar el curso.
