@@ -18,13 +18,13 @@ Para este Sprint identificamos como incremento tangible del proyecto:
 
 ## Retrospectiva del Sprint
 
-¿Que esta funcionando bien?
+* ¿Que esta funcionando bien?
 
 Se fijan metas y se cumplen objetivos.
 
 Hay compromiso por todos los miembros del equipo en terminar la materia aunque esten en una época donde les demandan mucho tiempo.
 
-¿Que debemos mejorar?
+* ¿Que debemos mejorar?
  
 Comunicar todos los detalles realizados por cada individuo.
 
