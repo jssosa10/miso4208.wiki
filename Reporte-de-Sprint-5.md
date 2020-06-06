@@ -6,7 +6,7 @@ Para este Sprint identificamos como incremento tangible del proyecto:
 
 * Se incrementa el numero de defectos encontrados por aplicación de forma manual y automática y se documentan en la pestaña de issues un total de 28 defectos encontrados de la siguiente manera: My Expenses 16, Ghost 10, koutchat 2.
 
-* Se agregan reportes en html para pruebas E2E, BDT y VRT donde podemos observar el numero de pruebas exitosas y fallidas desde el front end.
+* Se agregan reportes en html para pruebas E2E, BDT y VRT donde podemos observar el numero de pruebas exitosas y fallidas desde el front end de la herramienta.
 
 * Se ajustan Scripts con aserciones y pruebas negativas.
 
