@@ -1,0 +1,30 @@
+![](https://raw.github.com/jssosa10/miso4208/master/src/common/images/logo-uniandes.png)
+
+# Revisión del Sprint
+## Incremento:
+Para este Sprint identificamos como incremento tangible del proyecto:
+* Se incrementa el numero de defectos encontrados por aplicación de forma manual y automatica y se documentan en la pestaña de issues un total de 28 defectos encontrados asi: My Expenses 16, Ghost 10, koutchat 2.
+
+* Se agregan reportes en html para pruebas E2E, BDT y VRT donde podemos observar el numero de pruebas exitosas, fallidas desde el front end.
+
+* Se arreglan detalles técnicos de la herramienta
+
+* Avance en desarrollo del proyecto
+
+## Retrospectiva del Sprint
+
+¿Que esta funcionando bien?
+
+Se fijan metas y se cumplen objetivos
+
+Hay compromiso por todos los miembros del equipo en terminar la materia aunque esten en una época donde les demandan mucho tiempo
+
+¿Que debemos mejorar?
+ 
+Comunicar todos los detalles realizados por cada individuo.
+
+Acciones de mejora:
+
+Determinar puntos débiles de la herramienta 
+
+Realizar reunion final para terminar el curso
