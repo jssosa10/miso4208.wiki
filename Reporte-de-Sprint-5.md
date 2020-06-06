@@ -8,9 +8,9 @@ Para este Sprint identificamos como incremento tangible del proyecto:
 
 * Se agregan reportes en html para pruebas E2E, BDT y VRT donde podemos observar el numero de pruebas exitosas y fallidas desde el front end.
 
-*Se ajustan Scripts con aserciones y pruebas negativas.
+* Se ajustan Scripts con aserciones y pruebas negativas.
 
-*Las pruebas se corren con datos generados para encontrar fallos por lo tanto se generan datos con 1000 caracteres y con caracteres especiales.
+* Las pruebas se corren con datos generados para encontrar fallos por lo tanto se generan datos con 1000 caracteres y con caracteres especiales.
 
 * Se arreglan detalles técnicos de la herramienta.
 
