@@ -22,14 +22,14 @@ Para este Sprint identificamos como incremento tangible del proyecto:
 
 Se fijan metas y se cumplen objetivos.
 
-Hay compromiso por todos los miembros del equipo en terminar la materia aunque esten en una época donde les demandan mucho tiempo.
+Hay compromiso por todos los miembros del equipo en terminar la materia aunque estén en una época donde les demandan mucho tiempo.
 
-* ¿Que debemos mejorar?
- 
+* ¿Que debemos mejorar? 
+
 Comunicar todos los detalles realizados por cada individuo.
 
-Acciones de mejora:
+* Acciones de mejora:
 
-Determinar puntos débiles de la herramienta 
+Determinar puntos débiles de la herramienta.
 
 Realizar reunión final para terminar el curso.
