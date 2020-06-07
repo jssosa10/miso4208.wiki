@@ -4,7 +4,7 @@
 ## Incremento:
 Para este Sprint identificamos como incremento tangible del proyecto:
 
-*[Estrategia de pruebas 30 defectos ](https://github.com/jssosa10/miso4208/wiki/Estrategia-de-pruebas-30-defectos)
+* [Estrategia de pruebas 30 defectos ](https://github.com/jssosa10/miso4208/wiki/Estrategia-de-pruebas-30-defectos)
 
 * Se incrementa el numero de defectos encontrados por aplicación de forma manual y automática y se documentan en la pestaña de [issues](https://github.com/jssosa10/miso4208/issues) un total de 28 defectos encontrados de la siguiente manera: My Expenses 16, Ghost 10, koutchat 2.
 
