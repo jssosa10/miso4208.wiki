@@ -2,17 +2,49 @@
 
 La bitácora mostrará las acciones de la mas reciente (de primeras) a la mas antigua (de últimas)
 
-## Sprint 5 (En curso)
+   PARCIAL 02 PRACTICO PRESENTADO
 
+## Sprint 5 (Finalizado)
+
+### MicroSprint 3
+
+* **Presentación al docente Jueves 04 de Junio 2020:**
+
+   Se presenta al profesor el estado final de nuestra herramienta de automatización completa.
+
+   Se presentan los defectos encontrados en nuestras AUT.
+
+   PARCIAL 02 TEÓRICO PRESENTADO
+
+* **Presentación al docente Sábado 23 de Mayo 2020:**
+
+   Se presenta al profesor el estado de nuestra herramienta de automatización completa.
+
+   Se presentan los defectos encontrados en nuestras AUTs.
+
+***
+
+   SE EXTIENDE CUARENTENA NACIONAL PANDEMIA COVID-19 HASTA EL 30 DE JUNIO
+
+***
+### MicroSprint 2
+
+* **Consolidar evidencias MicroSprint 02 Sprint 05 Domingo 17 de Mayo 2020**
+
+   Se registran las evidencias trabajadas en grupo y se procede a grabar el vídeo de avance:
+
+   [![Sprint 5 - Avance](https://img.youtube.com/vi/r4Jeg3bOLns/0.jpg)](https://youtu.be/r4Jeg3bOLns "Sprint 5 - Avance")
+
+***
 ### MicroSprint 1
 
 * **Reunión virtual Jueves 07 de Mayo 2020:**
 
-Ajustes pendientes a realizar en la entrega del Sprint 4
+   Ajustes pendientes a realizar en la entrega del Sprint 4.
 
 * **Reunión virtual Miercoles 06 de Mayo 2020:**
 
-Ajustes pendientes a realizar en la entrega del Sprint 4
+   Ajustes pendientes a realizar en la entrega del Sprint 4.
 
 ***
 
@@ -20,7 +52,6 @@ Ajustes pendientes a realizar en la entrega del Sprint 4
 
 ***
 ***
-
 ## Sprint 4 (Finalizado)
 
 ### MicroSprint 3
@@ -33,7 +64,7 @@ Ajustes pendientes a realizar en la entrega del Sprint 4
   
 * **Reunión virtual Viernes 01 de Mayo 2020:**
 
-Se revisa los avances de sprint 4
+Se revisa los avances de sprint 4.
 
 ***
 ### MicroSprint 2
@@ -42,14 +73,14 @@ Se revisa los avances de sprint 4
 
    Se registran las evidencias trabajadas en grupo y se procede a grabar el vídeo de avance:
 
-   [![Sprint x - Avance](https://img.youtube.com/vi/x/0.jpg)](https://youtu.be/x "Sprint x - Avance")
+   [![Sprint 4 - Avance](https://img.youtube.com/vi/hKSuzxoStQo/0.jpg)](https://youtu.be/hKSuzxoStQo "Sprint 4 - Avance")
 
 ***
 ### MicroSprint 1
 
 * **Consolidar evidencias MicroSprint 01 Sprint 04 Sabado 18 de Abril 2020**
 
-Se revisa entre los integrantes requerimientos para el Sprint 4, ademas de revisarse los avances del front-end
+   Se revisa entre los integrantes requerimientos para el Sprint 4, ademas de revisarse los avances del front-end
 
 ***
 
@@ -57,7 +88,6 @@ Se revisa entre los integrantes requerimientos para el Sprint 4, ademas de revis
 
 ***
 ***
-
 ## Sprint 3 (Finalizado)
 
 ### MicroSprint 3
@@ -70,7 +100,7 @@ Se revisa entre los integrantes requerimientos para el Sprint 4, ademas de revis
   
 * **Reunión virtual Jueves 02 de Abril 2020:**
 
-Se revisa los avances de sprint 3
+   Se revisa los avances de sprint 3.
 
 ***
 ### MicroSprint 2
@@ -83,14 +113,16 @@ Se revisa los avances de sprint 3
 
 * **Reunión virtual Jueves 26 de Marzo 2020:**
 
-Se hace reunión para validar el ensamble de la funcionalidad de VRT entregada en un taller anterior
+   Se hace reunión para validar el ensamble de la funcionalidad de VRT entregada en un taller anterior.
 
 ***
 ### MicroSprint 1
 
 * **Consolidar evidencias MicroSprint 01 Sprint 03 Domingo 22 de Marzo 2020**
 
-Se revisa entre los integrantes requerimientos para el Sprint 3 (VRT y BDT a las aplicaciones).
+   Se revisa entre los integrantes requerimientos para el Sprint 3 (VRT y BDT a las aplicaciones).
+
+***
 
    SE DECLARA EMERGENCIA PANDEMIA COVID-19 (CUARENTENA NACIONAL)
  
@@ -104,7 +136,6 @@ Se revisa entre los integrantes requerimientos para el Sprint 3 (VRT y BDT a las
 
 ***
 ***
-
 ## Sprint 2 (Finalizado)
 
 ### MicroSprint 3
@@ -132,22 +163,22 @@ Se revisa entre los integrantes requerimientos para el Sprint 3 (VRT y BDT a las
 
 * **Reunion virtual Viernes 28 de Febrero 2020**
 
-   Seguimiento de implementación del software de Gestión y Automatizador de pruebas
+   Seguimiento de implementación del software de Gestión y Automatizador de pruebas.
 
 * **Reunion virtual Martes 25 de Febrero 2020**
 
-   Seguimiento de implementación de los workers
+   Seguimiento de implementación de los workers.
 
 ***
 ### MicroSprint 1
 
 * **Consolidar evidencias MicroSprint 01 Sprint 02 Domingo 23 de Febrero 2020**
 
-   Se registran las evidencias de las exploraciones de implementacion de pruebas end 2 end para web (cypress) como para movil (espresso / UIAutomator)
+   Se registran las evidencias de las exploraciones de implementacion de pruebas end 2 end para web (cypress) como para movil (espresso / UIAutomator).
 
 * **Conversación por chat grupal Jueves 20 de Febrero:**
 
-   Se hace distribución de cargas donde tres integrantes trabajaran en los workers (uno web y dos android) y el cuarto integrante estabilizara la app de invocación / orquestación
+   Se hace distribución de cargas donde tres integrantes trabajaran en los workers (uno web y dos android) y el cuarto integrante estabilizara la app de invocación / orquestación.
 
 * **Reunión virtual Martes 18 de Febrero:**
 
@@ -155,7 +186,6 @@ Se revisa entre los integrantes requerimientos para el Sprint 3 (VRT y BDT a las
 
 ***
 ***
-
 ## Sprint 1 (Finalizado)
 
 ### MicroSprint 3
@@ -191,7 +221,7 @@ Se revisa entre los integrantes requerimientos para el Sprint 3 (VRT y BDT a las
 
 * **Reunión virtual Viernes 07 de Febrero 2020:**
 
-   Se agrupan las dudas que tenemos para hacer consulta con el profesor Mario Linares el día Sábado en la Universidad
+   Se agrupan las dudas que tenemos para hacer consulta con el profesor Mario Linares el día Sábado en la Universidad.
 
 * **Reunión virtual Miercoles 05 de Febrero 2020:**
 
@@ -210,16 +240,13 @@ Se revisa entre los integrantes requerimientos para el Sprint 3 (VRT y BDT a las
 
    Finalmente se hace la rama master con el README.md del repo del grupo. Se hace la estructura de la Wiki y se registran las evidencias de las pruebas de humo.
 
-
 * **Reunión virtual Viernes 31 de Enero 2020:**
 
-   Se empieza a dialogar como debería ser la estructura del Wiki. Cada integrante sigue con sus pruebas de humo
-
+   Se empieza a dialogar como debería ser la estructura del Wiki. Cada integrante sigue con sus pruebas de humo.
 
 * **Reunión virtual Jueves 30 de Enero 2020:**
 
-   Distribuimos el registro de las pruebas de humo entre los integrantes del equipo
-
+   Distribuimos el registro de las pruebas de humo entre los integrantes del equipo.
 
 * **Reunión virtual Martes 28 de Enero 2020:**
 
@@ -234,7 +261,6 @@ Se revisa entre los integrantes requerimientos para el Sprint 3 (VRT y BDT a las
    | Web | Ghost	| https://github.com/TryGhost/Ghost |
    | Móvil | kouchat | https://github.com/blurpy/kouchat-android |
    | Móvil | MyExpenses | https://github.com/mtotschnig/MyExpenses |
-
 
 * **Creación repositorio Domingo 26 de Enero 2020:**
 
