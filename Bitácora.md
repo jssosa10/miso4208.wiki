@@ -2,8 +2,6 @@
 
 La bitácora mostrará las acciones de la mas reciente (de primeras) a la mas antigua (de últimas)
 
-   PARCIAL 02 PRACTICO PRESENTADO
-
 ## Sprint 5 (Finalizado)
 
 ### MicroSprint 3
