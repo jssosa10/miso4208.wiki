@@ -1,6 +1,6 @@
 ## [HOME](https://github.com/jssosa10/miso4208/wiki)
 ## [BITÁCORA](https://github.com/jssosa10/miso4208/wiki/Bit%C3%A1cora)
-## Sprint 5 (En curso)
+## Sprint 5 (Finalizado)
 + [[Reporte de Sprint 5]]
 + [[Estrategia de pruebas 30 defectos]]
 ## Sprint 4 ([VIDEO](https://youtu.be/VrXDowKdkIA "Sprint 4 - Video final")) 
